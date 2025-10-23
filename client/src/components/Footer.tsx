@@ -1,6 +1,4 @@
 import { Link } from "wouter";
-import { Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 export default function Footer() {
   const footerLinks = {
@@ -11,18 +9,10 @@ export default function Footer() {
       { label: "Contact", path: "/contact" },
     ],
     legal: [
-      { label: "Privacy Policy", path: "#" },
-      { label: "Terms of Service", path: "#" },
-      { label: "Cookie Policy", path: "#" },
+      { label: "Privacy Policy", path: "/privacy" },
+      { label: "Terms of Service", path: "/terms" },
     ],
   };
-
-  const socialLinks = [
-    { icon: Facebook, label: "Facebook", href: "#" },
-    { icon: Twitter, label: "Twitter", href: "#" },
-    { icon: Linkedin, label: "LinkedIn", href: "#" },
-    { icon: Instagram, label: "Instagram", href: "#" },
-  ];
 
   return (
     <footer className="border-t bg-foreground text-background">
@@ -36,22 +26,6 @@ export default function Footer() {
               Transforming businesses through expert consulting, training, and digital
               solutions.
             </p>
-            <div className="flex gap-2">
-              {socialLinks.map((social, index) => (
-                <Button
-                  key={index}
-                  variant="ghost"
-                  size="icon"
-                  asChild
-                  className="transition-transform hover:scale-110"
-                  data-testid={`button-social-${social.label.toLowerCase()}`}
-                >
-                  <a href={social.href} aria-label={social.label}>
-                    <social.icon className="h-4 w-4" />
-                  </a>
-                </Button>
-              ))}
-            </div>
           </div>
 
           <div>
@@ -72,12 +46,12 @@ export default function Footer() {
             <ul className="space-y-2">
               {footerLinks.legal.map((link, index) => (
                 <li key={index}>
-                  <a
+                  <Link
                     href={link.path}
                     className="text-sm text-background/70 hover:text-background transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

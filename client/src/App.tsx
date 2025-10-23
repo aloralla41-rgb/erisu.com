@@ -11,6 +11,7 @@ import About from "@/pages/About";
 import Catalog from "@/pages/Catalog";
 import Contact from "@/pages/Contact";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
+import TermsOfService from "@/pages/TermsOfService";
 import NotFound from "@/pages/not-found";
 
 const pageVariants = {
@@ -77,6 +78,11 @@ function Router() {
         <Route path="/privacy">
           <PageWrapper>
             <PrivacyPolicy />
+          </PageWrapper>
+        </Route>
+        <Route path="/terms">
+          <PageWrapper>
+            <TermsOfService />
           </PageWrapper>
         </Route>
         <Route>

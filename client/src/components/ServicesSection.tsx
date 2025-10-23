@@ -2,16 +2,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Target, Users, Zap, Shield, TrendingUp, Lightbulb } from "lucide-react";
 
 const services = [
-  {
-    icon: Target,
-    title: "Strategic Consulting",
-    description: "Expert guidance to align your business strategy with market opportunities and drive sustainable growth.",
-  },
-  {
-    icon: Users,
-    title: "Team Training",
-    description: "Comprehensive training programs designed to upskill your workforce and maximize productivity.",
-  },
+  
+
   {
     icon: Zap,
     title: "Digital Transformation",
@@ -20,7 +12,7 @@ const services = [
   {
     icon: Shield,
     title: "Risk Management",
-    description: "Proactive strategies to identify, assess, and mitigate business risks effectively.",
+    description: "Proactive strategies to identify, estimate and website risks effectively.",
   },
   {
     icon: TrendingUp,

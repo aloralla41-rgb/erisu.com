@@ -148,7 +148,7 @@ export default function ContactSection() {
           </p>
           <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
             <MessageSquare className="h-4 w-4 text-primary" />
-            <span className="font-medium">We respond within 24 hours</span>
+            <span className="font-medium">We respond within 24 hours on business days</span>
           </div>
         </motion.div>
 
