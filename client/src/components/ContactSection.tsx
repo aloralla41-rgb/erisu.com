@@ -71,23 +71,49 @@ export default function ContactSection() {
 
     setIsSubmitting(true);
     
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 1500));
-    
-    console.log("Form submitted:", formData);
-    setIsSubmitting(false);
-    setSubmitted(true);
-    
-    toast({
-      title: "Message Sent Successfully!",
-      description: "We'll get back to you within 24 hours.",
-    });
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          company: formData.company,
+          service: formData.service,
+          message: formData.message,
+        }),
+      });
 
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setFormData({ name: "", email: "", phone: "", company: "", service: "", message: "", privacy: false });
-      setSubmitted(false);
-    }, 3000);
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.message || "Failed to send message");
+      }
+
+      setIsSubmitting(false);
+      setSubmitted(true);
+      
+      toast({
+        title: "Message Sent Successfully!",
+        description: data.message || "We'll get back to you within 24 hours.",
+      });
+
+      // Reset form after 3 seconds
+      setTimeout(() => {
+        setFormData({ name: "", email: "", phone: "", company: "", service: "", message: "", privacy: false });
+        setSubmitted(false);
+      }, 3000);
+    } catch (error) {
+      setIsSubmitting(false);
+      toast({
+        title: "Failed to Send Message",
+        description: error instanceof Error ? error.message : "Please try again later or email us directly at info@erisu.eu",
+        variant: "destructive",
+      });
+    }
   };
 
   const contactInfo = [
