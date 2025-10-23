@@ -155,108 +155,65 @@ export default function ContactSection() {
                     initial={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     onSubmit={handleSubmit}
-                    className="space-y-6"
+                    className="space-y-5"
                   >
                     {/* Full Name */}
-                    <div className="relative">
+                    <div className="space-y-2">
+                      <label htmlFor="name" className="text-sm font-medium">
+                        Full Name <span className="text-red-500">*</span>
+                      </label>
                       <Input
                         id="name"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        onFocus={() => setFocusedField("name")}
-                        onBlur={() => setFocusedField(null)}
-                        className={`peer pt-6 pb-2 ${errors.name ? "border-red-500" : ""}`}
-                        placeholder=" "
+                        className={`h-11 ${errors.name ? "border-red-500 focus-visible:ring-red-500" : ""}`}
+                        placeholder="John Doe"
                         data-testid="input-name"
                       />
-                      <label
-                        htmlFor="name"
-                        className={`absolute left-3 transition-all duration-200 pointer-events-none
-                          ${focusedField === "name" || formData.name ? "top-2 text-xs text-primary" : "top-4 text-base text-muted-foreground"}
-                        `}
-                      >
-                        Full Name *
-                      </label>
-                      {errors.name && <p className="text-xs text-red-500 mt-1">{errors.name}</p>}
+                      {errors.name && <p className="text-xs text-red-500">{errors.name}</p>}
                     </div>
 
                     {/* Email */}
-                    <div className="relative">
+                    <div className="space-y-2">
+                      <label htmlFor="email" className="text-sm font-medium">
+                        Email <span className="text-red-500">*</span>
+                      </label>
                       <Input
                         id="email"
                         type="email"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        onFocus={() => setFocusedField("email")}
-                        onBlur={() => setFocusedField(null)}
-                        className={`peer pt-6 pb-2 ${errors.email ? "border-red-500" : ""}`}
-                        placeholder=" "
+                        className={`h-11 ${errors.email ? "border-red-500 focus-visible:ring-red-500" : ""}`}
+                        placeholder="john@example.com"
                         data-testid="input-email"
                       />
-                      <label
-                        htmlFor="email"
-                        className={`absolute left-3 transition-all duration-200 pointer-events-none
-                          ${focusedField === "email" || formData.email ? "top-2 text-xs text-primary" : "top-4 text-base text-muted-foreground"}
-                        `}
-                      >
-                        Email Address *
-                      </label>
-                      {errors.email && <p className="text-xs text-red-500 mt-1">{errors.email}</p>}
+                      {errors.email && <p className="text-xs text-red-500">{errors.email}</p>}
                     </div>
 
                     {/* Phone (Optional) */}
-                    <div className="relative">
+                    <div className="space-y-2">
+                      <label htmlFor="phone" className="text-sm font-medium text-muted-foreground">
+                        Phone Number <span className="text-xs">(Optional)</span>
+                      </label>
                       <Input
                         id="phone"
                         type="tel"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        onFocus={() => setFocusedField("phone")}
-                        onBlur={() => setFocusedField(null)}
-                        className="peer pt-6 pb-2"
-                        placeholder=" "
+                        className="h-11"
+                        placeholder="+1 (555) 123-4567"
                         data-testid="input-phone"
                       />
-                      <label
-                        htmlFor="phone"
-                        className={`absolute left-3 transition-all duration-200 pointer-events-none
-                          ${focusedField === "phone" || formData.phone ? "top-2 text-xs text-primary" : "top-4 text-base text-muted-foreground"}
-                        `}
-                      >
-                        Phone Number (Optional)
-                      </label>
-                    </div>
-
-                    {/* Company */}
-                    <div className="relative">
-                      <Input
-                        id="company"
-                        value={formData.company}
-                        onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        onFocus={() => setFocusedField("company")}
-                        onBlur={() => setFocusedField(null)}
-                        className="peer pt-6 pb-2"
-                        placeholder=" "
-                        data-testid="input-company"
-                      />
-                      <label
-                        htmlFor="company"
-                        className={`absolute left-3 transition-all duration-200 pointer-events-none
-                          ${focusedField === "company" || formData.company ? "top-2 text-xs text-primary" : "top-4 text-base text-muted-foreground"}
-                        `}
-                      >
-                        Company / Organization (Optional)
-                      </label>
                     </div>
 
                     {/* Service Interested In */}
                     <div className="space-y-2">
                       <label className="text-sm font-medium text-muted-foreground">
-                        Service Interested In
+                        Service Interested In <span className="text-xs">(Optional)</span>
                       </label>
                       <Select value={formData.service} onValueChange={(value) => setFormData({ ...formData, service: value })}>
-                        <SelectTrigger className="w-full" data-testid="select-service">
-                          <SelectValue placeholder="Select a service" />
+                        <SelectTrigger className="w-full h-11" data-testid="select-service">
+                          <SelectValue placeholder="Select a service..." />
                         </SelectTrigger>
                         <SelectContent>
                           {services.map((service) => (
@@ -269,43 +226,36 @@ export default function ContactSection() {
                     </div>
 
                     {/* Message */}
-                    <div className="relative">
+                    <div className="space-y-2">
+                      <label htmlFor="message" className="text-sm font-medium">
+                        Your Message <span className="text-red-500">*</span>
+                      </label>
                       <Textarea
                         id="message"
-                        rows={5}
+                        rows={4}
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                        onFocus={() => setFocusedField("message")}
-                        onBlur={() => setFocusedField(null)}
-                        className={`peer pt-6 pb-2 resize-none ${errors.message ? "border-red-500" : ""}`}
-                        placeholder=" "
+                        className={`resize-none ${errors.message ? "border-red-500 focus-visible:ring-red-500" : ""}`}
+                        placeholder="Tell us about your needs..."
                         data-testid="input-message"
                       />
-                      <label
-                        htmlFor="message"
-                        className={`absolute left-3 transition-all duration-200 pointer-events-none
-                          ${focusedField === "message" || formData.message ? "top-2 text-xs text-primary" : "top-4 text-base text-muted-foreground"}
-                        `}
-                      >
-                        Your Message *
-                      </label>
-                      {errors.message && <p className="text-xs text-red-500 mt-1">{errors.message}</p>}
+                      {errors.message && <p className="text-xs text-red-500">{errors.message}</p>}
                     </div>
 
                     {/* Privacy Policy */}
-                    <div className="flex items-start gap-2">
+                    <div className="flex items-start gap-3 pt-2">
                       <Checkbox
                         id="privacy"
                         checked={formData.privacy}
                         onCheckedChange={(checked) => setFormData({ ...formData, privacy: checked as boolean })}
-                        className={errors.privacy ? "border-red-500" : ""}
+                        className={`mt-0.5 ${errors.privacy ? "border-red-500" : ""}`}
                         data-testid="checkbox-privacy"
                       />
-                      <label htmlFor="privacy" className="text-sm text-muted-foreground leading-tight cursor-pointer">
-                        I agree to the <a href="#" className="text-primary hover:underline">Privacy Policy</a> and consent to being contacted
+                      <label htmlFor="privacy" className="text-sm text-muted-foreground leading-relaxed cursor-pointer">
+                        I agree to the <a href="#" className="text-primary hover:underline font-medium">Privacy Policy</a> and consent to being contacted
                       </label>
                     </div>
-                    {errors.privacy && <p className="text-xs text-red-500">{errors.privacy}</p>}
+                    {errors.privacy && <p className="text-xs text-red-500 pl-8">{errors.privacy}</p>}
 
                     {/* Submit Button */}
                     <Button
