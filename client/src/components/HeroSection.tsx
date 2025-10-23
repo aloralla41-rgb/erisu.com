@@ -10,7 +10,7 @@ export default function HeroSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <h1 className="text-5xl lg:text-6xl font-bold tracking-tight">
-              Transform Your Business with{" "}
+              Transform your website with{" "}
               <span className="bg-gradient-to-r from-primary to-chart-2 bg-clip-text text-transparent">
                 Expert Solutions
               </span>
@@ -30,6 +30,19 @@ export default function HeroSection() {
                   Learn More
                 </Button>
               </Link>
+            </div>
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <div className="flex -space-x-2">
+                {[1, 2, 3, 4].map((i) => (
+                  <div
+                    key={i}
+                    className="h-8 w-8 rounded-full bg-primary/20 border-2 border-background flex items-center justify-center text-xs font-medium"
+                  >
+                    {String.fromCharCode(64 + i)}
+                  </div>
+                ))}
+              </div>
+              <span>Trusted by 500+ businesses worldwide</span>
             </div>
           </div>
           <div className="relative">
