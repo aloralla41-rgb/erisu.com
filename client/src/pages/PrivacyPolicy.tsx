@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
                 Privacy Policy
               </h1>
               <p className="text-sm text-muted-foreground italic mt-1">
-                Effective Date: January 1, 2024 | Last Updated: January 1, 2024
+                Effective Date: January 1, 2025 | Last Updated: January 1, 2025
               </p>
             </div>
           </div>
@@ -250,7 +250,7 @@ export default function PrivacyPolicy() {
 
             <div className="text-center pt-8 mt-8 border-t">
               <p className="text-sm text-muted-foreground">
-                © 2024 Erisu. All rights reserved.
+                © 2025 Erisu. All rights reserved.
               </p>
               <div className="flex items-center justify-center gap-4 mt-3">
                 <Link href="/" className="text-sm text-primary hover:underline">Back to Home</Link>
