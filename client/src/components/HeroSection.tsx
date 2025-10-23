@@ -31,19 +31,6 @@ export default function HeroSection() {
                 </Button>
               </Link>
             </div>
-            <div className="flex items-center gap-2 text-sm text-muted-foreground">
-              <div className="flex -space-x-2">
-                {[1, 2, 3, 4].map((i) => (
-                  <div
-                    key={i}
-                    className="h-8 w-8 rounded-full bg-primary/20 border-2 border-background flex items-center justify-center text-xs font-medium"
-                  >
-                    {String.fromCharCode(64 + i)}
-                  </div>
-                ))}
-              </div>
-              <span>Trusted by 500+ businesses worldwide</span>
-            </div>
           </div>
           <div className="relative">
             <div className="relative rounded-xl overflow-hidden shadow-2xl">
