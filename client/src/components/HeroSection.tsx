@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 import heroImage from "@assets/generated_images/Hero_collaboration_workspace_image_79cb7770.png";
 
 export default function HeroSection() {
@@ -19,13 +20,17 @@ export default function HeroSection() {
               to help your organization achieve excellence and sustainable growth.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="gap-2 transition-transform hover:scale-105" data-testid="button-get-started">
-                Get Started
-                <ArrowRight className="h-4 w-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="transition-transform hover:scale-105" data-testid="button-learn-more">
-                Learn More
-              </Button>
+              <Link href="/contact" asChild>
+                <Button size="lg" className="gap-2 transition-transform hover:scale-105" data-testid="button-get-started">
+                  Get Started
+                  <ArrowRight className="h-4 w-4" />
+                </Button>
+              </Link>
+              <Link href="/about" asChild>
+                <Button size="lg" variant="outline" className="transition-transform hover:scale-105" data-testid="button-learn-more">
+                  Learn More
+                </Button>
+              </Link>
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <div className="flex -space-x-2">
