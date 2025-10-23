@@ -38,11 +38,6 @@ export default function ContactSection() {
     }
   };
 
-  const handleClickOutsideOptional = () => {
-    if (showOptional && !formData.phone && !formData.company && !formData.service) {
-      setShowOptional(false);
-    }
-  };
 
   const validateForm = () => {
     const newErrors: Record<string, string> = {};
@@ -274,7 +269,6 @@ export default function ContactSection() {
                             exit={{ opacity: 0, height: 0 }}
                             transition={{ duration: 0.3, ease: "easeInOut" }}
                             className="space-y-4 overflow-hidden"
-                            onBlur={handleClickOutsideOptional}
                           >
                             <div className="flex items-center justify-between pb-2 border-b">
                               <span className="text-sm font-medium text-muted-foreground">Optional Information</span>
