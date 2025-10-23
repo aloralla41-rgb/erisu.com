@@ -334,7 +334,7 @@ export default function ContactSection() {
                         data-testid="checkbox-privacy"
                       />
                       <label htmlFor="privacy" className="text-xs text-muted-foreground leading-relaxed cursor-pointer">
-                        I agree to the <a href="#" className="text-primary hover:underline font-medium">Privacy Policy</a> and consent to being contacted
+                        I agree to the <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">Privacy Policy</a> and consent to being contacted
                       </label>
                     </div>
                     {errors.privacy && <p className="text-xs text-red-500 pl-7">{errors.privacy}</p>}

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Erisu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #2563eb;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2563eb;
+        }
+
+        h2 {
+            color: #1e40af;
+            font-size: 1.8rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            color: #334155;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #4b5563;
+            line-height: 1.8;
+        }
+
+        ul {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #4b5563;
+        }
+
+        .effective-date {
+            font-style: italic;
+            color: #6b7280;
+            margin-bottom: 30px;
+        }
+
+        .contact-box {
+            background: #f3f4f6;
+            border-left: 4px solid #2563eb;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="effective-date">Effective Date: January 1, 2024 | Last Updated: January 1, 2024</p>
+
+        <div class="section">
+            <p>At <strong>Erisu</strong> ("we," "our," or "us"), we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, use our services, or engage with us for website development and related services.</p>
+            
+            <p>By using our services or accessing our website, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
+        </div>
+
+        <div class="section">
+            <h2>1. Information We Collect</h2>
+            
+            <h3>1.1 Personal Information You Provide</h3>
+            <p>We collect information that you voluntarily provide to us when you:</p>
+            <ul>
+                <li>Request a quote or consultation</li>
+                <li>Sign up for our services</li>
+                <li>Contact us via forms, email, or phone</li>
+                <li>Subscribe to our newsletter</li>
+                <li>Create an account on our client portal</li>
+            </ul>
+            
+            <p>This information may include:</p>
+            <ul>
+                <li>Name and job title</li>
+                <li>Company/organization name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Billing address</li>
+                <li>Payment information (processed securely through third-party providers)</li>
+                <li>Project requirements and specifications</li>
+            </ul>
+
+            <h3>1.2 Information Collected Automatically</h3>
+            <p>When you visit our website, we automatically collect certain information about your device, including:</p>
+            <ul>
+                <li>IP address</li>
+                <li>Browser type and version</li>
+                <li>Operating system</li>
+                <li>Referring website</li>
+                <li>Pages viewed and time spent on pages</li>
+                <li>Click patterns and website navigation</li>
+                <li>Date and time of visit</li>
+            </ul>
+
+            <h3>1.3 Cookies and Tracking Technologies</h3>
+            <p>We use cookies and similar tracking technologies to track activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. How We Use Your Information</h2>
+            
+            <p>We use the collected information for various purposes:</p>
+            <ul>
+                <li><strong>Service Delivery:</strong> To provide, maintain, and improve our website development services</li>
+                <li><strong>Communication:</strong> To respond to inquiries, provide customer support, and send project updates</li>
+                <li><strong>Contract Fulfillment:</strong> To manage projects, process payments, and deliver completed websites</li>
+                <li><strong>Marketing:</strong> To send promotional materials, newsletters, and service updates (with your consent)</li>
+                <li><strong>Analytics:</strong> To analyze website usage and improve user experience</li>
+                <li><strong>Legal Compliance:</strong> To comply with legal obligations and protect our rights</li>
+                <li><strong>Security:</strong> To detect, prevent, and address technical issues and protect against fraudulent activity</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3. How We Share Your Information</h2>
+            
+            <p>We do not sell, trade, or rent your personal information to third parties. We may share your information in the following circumstances:</p>
+            
+            <h3>3.1 Service Providers</h3>
+            <p>We may share your information with third-party service providers who assist us in:</p>
+            <ul>
+                <li>Web hosting and cloud storage</li>
+                <li>Payment processing</li>
+                <li>Email delivery</li>
+                <li>Analytics and performance monitoring</li>
+                <li>Customer relationship management</li>
+            </ul>
+
+            <h3>3.2 Business Partners</h3>
+            <p>With your consent, we may share information with trusted business partners for collaborative projects or joint services.</p>
+
+            <h3>3.3 Legal Requirements</h3>
+            <p>We may disclose your information if required to do so by law or in response to valid requests by public authorities.</p>
+
+            <h3>3.4 Business Transfers</h3>
+            <p>In the event of a merger, acquisition, or sale of assets, your information may be transferred as part of that transaction.</p>
+        </div>
+
+        <div class="section">
+            <h2>4. Data Security</h2>
+            
+            <p>We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. These measures include:</p>
+            <ul>
+                <li>SSL encryption for data transmission</li>
+                <li>Secure password requirements and authentication protocols</li>
+                <li>Regular security audits and updates</li>
+                <li>Limited access to personal information on a need-to-know basis</li>
+                <li>Secure backup systems</li>
+            </ul>
+            
+            <p>However, no method of transmission over the Internet or electronic storage is 100% secure. While we strive to protect your personal information, we cannot guarantee absolute security.</p>
+        </div>
+
+        <div class="section">
+            <h2>5. Data Retention</h2>
+            
+            <p>We retain your personal information only for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required by law. Typical retention periods include:</p>
+            <ul>
+                <li><strong>Client project data:</strong> 3 years after project completion</li>
+                <li><strong>Financial records:</strong> 7 years as required by law</li>
+                <li><strong>Marketing communications:</strong> Until you unsubscribe</li>
+                <li><strong>Website analytics:</strong> 26 months</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. Your Rights and Choices</h2>
+            
+            <p>Depending on your location, you may have the following rights regarding your personal information:</p>
+            
+            <h3>6.1 Access and Portability</h3>
+            <p>You have the right to request access to the personal information we hold about you and receive it in a portable format.</p>
+
+            <h3>6.2 Correction</h3>
+            <p>You can request that we correct any inaccurate or incomplete personal information.</p>
+
+            <h3>6.3 Deletion</h3>
+            <p>You may request that we delete your personal information, subject to certain legal exceptions.</p>
+
+            <h3>6.4 Opt-Out</h3>
+            <p>You can opt-out of receiving marketing communications from us by clicking the "unsubscribe" link in emails or contacting us directly.</p>
+
+            <h3>6.5 Do Not Track</h3>
+            <p>We do not currently respond to Do Not Track browser signals.</p>
+        </div>
+
+        <div class="section">
+            <h2>7. Third-Party Websites</h2>
+            
+            <p>Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review the privacy policies of any third-party sites you visit.</p>
+        </div>
+
+        <div class="section">
+            <h2>8. Children's Privacy</h2>
+            
+            <p>Our services are not directed to individuals under the age of 16. We do not knowingly collect personal information from children under 16. If you become aware that a child has provided us with personal information, please contact us, and we will take steps to delete such information.</p>
+        </div>
+
+        <div class="section">
+            <h2>9. International Data Transfers</h2>
+            
+            <p>Your information may be transferred to and maintained on servers located outside of your jurisdiction. By using our services, you consent to such transfers. We ensure that appropriate safeguards are in place to protect your information in accordance with this Privacy Policy.</p>
+        </div>
+
+        <div class="section">
+            <h2>10. California Privacy Rights</h2>
+            
+            <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA), including:</p>
+            <ul>
+                <li>The right to know what personal information we collect, use, and disclose</li>
+                <li>The right to delete your personal information</li>
+                <li>The right to opt-out of the sale of personal information (we do not sell personal information)</li>
+                <li>The right to non-discrimination for exercising your privacy rights</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>11. GDPR Compliance (European Users)</h2>
+            
+            <p>If you are located in the European Economic Area (EEA), you have additional rights under the General Data Protection Regulation (GDPR):</p>
+            <ul>
+                <li><strong>Legal Basis:</strong> We process your personal information based on legitimate interests, consent, or contract fulfillment</li>
+                <li><strong>Data Protection Officer:</strong> You may contact our data protection team for any privacy concerns</li>
+                <li><strong>Right to Restrict:</strong> You can request restriction of processing of your personal information</li>
+                <li><strong>Right to Object:</strong> You can object to processing based on legitimate interests</li>
+                <li><strong>Right to Complain:</strong> You have the right to lodge a complaint with your local data protection authority</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>12. Updates to This Privacy Policy</h2>
+            
+            <p>We may update our Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of any material changes by:</p>
+            <ul>
+                <li>Posting the new Privacy Policy on this page</li>
+                <li>Updating the "Last Updated" date at the top of this policy</li>
+                <li>Sending an email notification for significant changes</li>
+            </ul>
+            
+            <p>We encourage you to review this Privacy Policy periodically to stay informed about how we are protecting your information.</p>
+        </div>
+
+        <div class="section">
+            <h2>13. Contact Information</h2>
+            
+            <div class="contact-box">
+                <h3>Questions About This Privacy Policy?</h3>
+                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
+                <p>
+                    <strong>Erisu - Website Development Services</strong><br>
+                    Email: privacy@erisu.com<br>
+                    Phone: [Your Phone Number]<br>
+                    Address: [Your Business Address]<br>
+                </p>
+                <p><strong>Data Protection Officer:</strong><br>
+                Email: dpo@erisu.com</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>14. Consent</h2>
+            
+            <p>By using our website and services, you hereby consent to our Privacy Policy and agree to its terms. If you do not agree with this policy, please do not use our services or provide us with your personal information.</p>
+        </div>
+
+        <div class="section">
+            <p style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #e5e7eb; color: #6b7280;">
+                © 2024 Erisu. All rights reserved. | <a href="/">Back to Home</a> | <a href="/terms">Terms of Service</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
