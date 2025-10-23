@@ -88,7 +88,7 @@ export default function ContactSection() {
                     data-testid="input-message"
                   />
                 </div>
-                <Button type="submit" className="w-full" data-testid="button-submit">
+                <Button type="submit" className="w-full transition-transform hover:scale-105" data-testid="button-submit">
                   Send Message
                 </Button>
               </form>

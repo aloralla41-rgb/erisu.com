@@ -43,6 +43,7 @@ export default function Footer() {
                   variant="ghost"
                   size="icon"
                   asChild
+                  className="transition-transform hover:scale-110"
                   data-testid={`button-social-${social.label.toLowerCase()}`}
                 >
                   <a href={social.href} aria-label={social.label}>

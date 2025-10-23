@@ -19,11 +19,11 @@ export default function HeroSection() {
               to help your organization achieve excellence and sustainable growth.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="gap-2" data-testid="button-get-started">
+              <Button size="lg" className="gap-2 transition-transform hover:scale-105" data-testid="button-get-started">
                 Get Started
                 <ArrowRight className="h-4 w-4" />
               </Button>
-              <Button size="lg" variant="outline" data-testid="button-learn-more">
+              <Button size="lg" variant="outline" className="transition-transform hover:scale-105" data-testid="button-learn-more">
                 Learn More
               </Button>
             </div>

@@ -42,7 +42,7 @@ export default function CatalogSection() {
           {catalogItems.map((item, index) => (
             <Card
               key={index}
-              className="overflow-hidden hover-elevate transition-all duration-300"
+              className="overflow-hidden hover-elevate transition-all duration-300 hover:scale-105"
               data-testid={`card-catalog-${index}`}
             >
               <div className="aspect-square overflow-hidden bg-muted">
@@ -61,7 +61,7 @@ export default function CatalogSection() {
                 <p className="text-muted-foreground">{item.description}</p>
               </CardContent>
               <CardFooter className="p-6 pt-0">
-                <Button variant="ghost" className="gap-2 p-0" data-testid={`button-learn-more-${index}`}>
+                <Button variant="ghost" className="gap-2 p-0 transition-transform hover:scale-105" data-testid={`button-learn-more-${index}`}>
                   Learn More
                   <ArrowRight className="h-4 w-4" />
                 </Button>

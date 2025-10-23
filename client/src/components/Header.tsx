@@ -34,7 +34,7 @@ export default function Header() {
                 <a>
                   <Button
                     variant="ghost"
-                    className="font-medium hover:bg-primary hover:text-primary-foreground"
+                    className="font-medium hover:bg-primary hover:text-primary-foreground transition-all hover:scale-105"
                     data-testid={`link-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {item.label}
