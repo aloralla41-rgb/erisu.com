@@ -50,7 +50,7 @@ export default function ServicesSection() {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="hover-elevate transition-all duration-300"
+              className="hover-elevate transition-all duration-300 hover:scale-105"
               data-testid={`card-service-${index}`}
             >
               <CardContent className="p-6 space-y-4">
