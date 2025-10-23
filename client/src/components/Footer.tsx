@@ -25,14 +25,14 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="border-t bg-muted/30">
+    <footer className="border-t bg-foreground text-background">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-12">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div className="space-y-4">
             <div className="text-2xl font-bold bg-gradient-to-r from-primary to-chart-2 bg-clip-text text-transparent">
               Erisu
             </div>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-background/80">
               Transforming businesses through expert consulting, training, and digital
               solutions.
             </p>
@@ -59,7 +59,7 @@ export default function Footer() {
               {footerLinks.company.map((link, index) => (
                 <li key={index}>
                   <Link href={link.path}>
-                    <a className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                    <a className="text-sm text-background/70 hover:text-background transition-colors">
                       {link.label}
                     </a>
                   </Link>
@@ -75,7 +75,7 @@ export default function Footer() {
                 <li key={index}>
                   <a
                     href={link.path}
-                    className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+                    className="text-sm text-background/70 hover:text-background transition-colors"
                   >
                     {link.label}
                   </a>
@@ -85,7 +85,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t pt-8 text-center text-sm text-muted-foreground">
+        <div className="border-t border-background/20 pt-8 text-center text-sm text-background/60">
           <p>&copy; {new Date().getFullYear()} Erisu. All rights reserved.</p>
         </div>
       </div>
