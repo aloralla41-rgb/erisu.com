@@ -34,7 +34,7 @@ export default function Header() {
                 <a>
                   <Button
                     variant="ghost"
-                    className={`font-medium ${isActive(item.path) ? 'bg-primary text-primary-foreground' : 'hover:bg-primary hover:text-primary-foreground'}`}
+                    className="font-medium hover:bg-primary hover:text-primary-foreground"
                     data-testid={`link-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {item.label}
@@ -65,7 +65,7 @@ export default function Header() {
                   <a onClick={() => setMobileMenuOpen(false)}>
                     <Button
                       variant="ghost"
-                      className={`w-full justify-start font-medium ${isActive(item.path) ? 'bg-primary text-primary-foreground' : 'hover:bg-primary hover:text-primary-foreground'}`}
+                      className="w-full justify-start font-medium hover:bg-primary hover:text-primary-foreground"
                       data-testid={`link-mobile-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                     >
                       {item.label}
