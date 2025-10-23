@@ -12,7 +12,7 @@ export default function ContactSection() {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [focusedField, setFocusedField] = useState<string | null>(null);
+  const [showOptional, setShowOptional] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -24,6 +24,25 @@ export default function ContactSection() {
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
+
+  const handleOptionalToggle = () => {
+    if (showOptional) {
+      // Check if optional fields are empty
+      if (!formData.phone && !formData.company && !formData.service) {
+        setShowOptional(false);
+      } else {
+        setShowOptional(false);
+      }
+    } else {
+      setShowOptional(true);
+    }
+  };
+
+  const handleClickOutsideOptional = () => {
+    if (showOptional && !formData.phone && !formData.company && !formData.service) {
+      setShowOptional(false);
+    }
+  };
 
   const validateForm = () => {
     const newErrors: Record<string, string> = {};
@@ -127,7 +146,7 @@ export default function ContactSection() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="relative"
           >
-            <div className="bg-card border rounded-2xl p-8 shadow-2xl backdrop-blur-sm">
+            <div className="bg-card border rounded-2xl p-6 shadow-xl backdrop-blur-sm max-w-md mx-auto lg:mx-0">
               <AnimatePresence mode="wait">
                 {submitted ? (
                   <motion.div
@@ -155,10 +174,10 @@ export default function ContactSection() {
                     initial={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
                     onSubmit={handleSubmit}
-                    className="space-y-5"
+                    className="space-y-4"
                   >
                     {/* Full Name */}
-                    <div className="space-y-2">
+                    <div className="space-y-1.5">
                       <label htmlFor="name" className="text-sm font-medium">
                         Full Name <span className="text-red-500">*</span>
                       </label>
@@ -166,7 +185,7 @@ export default function ContactSection() {
                         id="name"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        className={`h-11 ${errors.name ? "border-red-500 focus-visible:ring-red-500" : ""}`}
+                        className={`h-10 ${errors.name ? "border-red-500 focus-visible:ring-red-500" : ""}`}
                         placeholder="John Doe"
                         data-testid="input-name"
                       />
@@ -174,7 +193,7 @@ export default function ContactSection() {
                     </div>
 
                     {/* Email */}
-                    <div className="space-y-2">
+                    <div className="space-y-1.5">
                       <label htmlFor="email" className="text-sm font-medium">
                         Email <span className="text-red-500">*</span>
                       </label>
@@ -183,56 +202,21 @@ export default function ContactSection() {
                         type="email"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className={`h-11 ${errors.email ? "border-red-500 focus-visible:ring-red-500" : ""}`}
+                        className={`h-10 ${errors.email ? "border-red-500 focus-visible:ring-red-500" : ""}`}
                         placeholder="john@example.com"
                         data-testid="input-email"
                       />
                       {errors.email && <p className="text-xs text-red-500">{errors.email}</p>}
                     </div>
 
-                    {/* Phone (Optional) */}
-                    <div className="space-y-2">
-                      <label htmlFor="phone" className="text-sm font-medium text-muted-foreground">
-                        Phone Number <span className="text-xs">(Optional)</span>
-                      </label>
-                      <Input
-                        id="phone"
-                        type="tel"
-                        value={formData.phone}
-                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="h-11"
-                        placeholder="+1 (555) 123-4567"
-                        data-testid="input-phone"
-                      />
-                    </div>
-
-                    {/* Service Interested In */}
-                    <div className="space-y-2">
-                      <label className="text-sm font-medium text-muted-foreground">
-                        Service Interested In <span className="text-xs">(Optional)</span>
-                      </label>
-                      <Select value={formData.service} onValueChange={(value) => setFormData({ ...formData, service: value })}>
-                        <SelectTrigger className="w-full h-11" data-testid="select-service">
-                          <SelectValue placeholder="Select a service..." />
-                        </SelectTrigger>
-                        <SelectContent>
-                          {services.map((service) => (
-                            <SelectItem key={service} value={service}>
-                              {service}
-                            </SelectItem>
-                          ))}
-                        </SelectContent>
-                      </Select>
-                    </div>
-
                     {/* Message */}
-                    <div className="space-y-2">
+                    <div className="space-y-1.5">
                       <label htmlFor="message" className="text-sm font-medium">
                         Your Message <span className="text-red-500">*</span>
                       </label>
                       <Textarea
                         id="message"
-                        rows={4}
+                        rows={3}
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         className={`resize-none ${errors.message ? "border-red-500 focus-visible:ring-red-500" : ""}`}
@@ -242,8 +226,106 @@ export default function ContactSection() {
                       {errors.message && <p className="text-xs text-red-500">{errors.message}</p>}
                     </div>
 
+                    {/* Optional Fields Section */}
+                    <div className="pt-2">
+                      <AnimatePresence mode="wait">
+                        {!showOptional ? (
+                          <motion.div
+                            key="button"
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            exit={{ opacity: 0 }}
+                            transition={{ duration: 0.2 }}
+                          >
+                            <Button
+                              type="button"
+                              variant="outline"
+                              onClick={handleOptionalToggle}
+                              className="w-full h-10 text-sm border-dashed hover:border-solid hover:bg-primary/5"
+                            >
+                              <HelpCircle className="h-4 w-4 mr-2" />
+                              Optional Information
+                            </Button>
+                          </motion.div>
+                        ) : (
+                          <motion.div
+                            key="fields"
+                            initial={{ opacity: 0, height: 0 }}
+                            animate={{ opacity: 1, height: "auto" }}
+                            exit={{ opacity: 0, height: 0 }}
+                            transition={{ duration: 0.3, ease: "easeInOut" }}
+                            className="space-y-4 overflow-hidden"
+                            onBlur={handleClickOutsideOptional}
+                          >
+                            <div className="flex items-center justify-between pb-2 border-b">
+                              <span className="text-sm font-medium text-muted-foreground">Optional Information</span>
+                              <Button
+                                type="button"
+                                variant="ghost"
+                                size="sm"
+                                onClick={handleOptionalToggle}
+                                className="h-7 text-xs"
+                              >
+                                Hide
+                              </Button>
+                            </div>
+
+                            {/* Phone */}
+                            <div className="space-y-1.5">
+                              <label htmlFor="phone" className="text-sm font-medium text-muted-foreground">
+                                Phone Number
+                              </label>
+                              <Input
+                                id="phone"
+                                type="tel"
+                                value={formData.phone}
+                                onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                                className="h-10"
+                                placeholder="+1 (555) 123-4567"
+                                data-testid="input-phone"
+                              />
+                            </div>
+
+                            {/* Company */}
+                            <div className="space-y-1.5">
+                              <label htmlFor="company" className="text-sm font-medium text-muted-foreground">
+                                Company / Organization
+                              </label>
+                              <Input
+                                id="company"
+                                value={formData.company}
+                                onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                                className="h-10"
+                                placeholder="Your company name"
+                                data-testid="input-company"
+                              />
+                            </div>
+
+                            {/* Service */}
+                            <div className="space-y-1.5">
+                              <label className="text-sm font-medium text-muted-foreground">
+                                Service Interested In
+                              </label>
+                              <Select value={formData.service} onValueChange={(value) => setFormData({ ...formData, service: value })}>
+                                <SelectTrigger className="w-full h-10" data-testid="select-service">
+                                  <SelectValue placeholder="Select a service..." />
+                                </SelectTrigger>
+                                <SelectContent>
+                                  {services.map((service) => (
+                                    <SelectItem key={service} value={service}>
+                                      {service}
+                                    </SelectItem>
+                                  ))}
+                                </SelectContent>
+                              </Select>
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+
                     {/* Privacy Policy */}
-                    <div className="flex items-start gap-3 pt-2">
+                    <div className="flex items-start gap-2.5 pt-2">
                       <Checkbox
                         id="privacy"
                         checked={formData.privacy}
@@ -251,17 +333,27 @@ export default function ContactSection() {
                         className={`mt-0.5 ${errors.privacy ? "border-red-500" : ""}`}
                         data-testid="checkbox-privacy"
                       />
-                      <label htmlFor="privacy" className="text-sm text-muted-foreground leading-relaxed cursor-pointer">
+                      <label htmlFor="privacy" className="text-xs text-muted-foreground leading-relaxed cursor-pointer">
                         I agree to the <a href="#" className="text-primary hover:underline font-medium">Privacy Policy</a> and consent to being contacted
                       </label>
                     </div>
-                    {errors.privacy && <p className="text-xs text-red-500 pl-8">{errors.privacy}</p>}
+                    {errors.privacy && <p className="text-xs text-red-500 pl-7">{errors.privacy}</p>}
+
+                    {/* Security Note */}
+                    <div className="flex items-start gap-2 p-3 rounded-lg bg-primary/5 border border-primary/10">
+                      <div className="h-5 w-5 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <CheckCircle2 className="h-3 w-3 text-primary" />
+                      </div>
+                      <p className="text-xs text-muted-foreground leading-relaxed">
+                        All of your information is secured and not publicly available to anyone other than us.
+                      </p>
+                    </div>
 
                     {/* Submit Button */}
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full h-12 text-base font-semibold bg-gradient-to-r from-primary to-chart-2 hover:shadow-lg transition-all duration-300 hover:scale-[1.02]"
+                      className="w-full h-11 text-base font-semibold bg-gradient-to-r from-primary to-chart-2 hover:shadow-lg transition-all duration-300 hover:scale-[1.02]"
                       data-testid="button-submit"
                     >
                       {isSubmitting ? (
