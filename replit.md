@@ -52,9 +52,13 @@ npm run db:push
 - `DATABASE_URL`: PostgreSQL connection string (automatically set by Replit)
 - `PORT`: Server port (default: 5000)
 - `NODE_ENV`: Environment (development/production)
+- `SMTP_HOST`: SMTP server hostname for sending emails
+- `SMTP_PORT`: SMTP server port (typically 587)
+- `SMTP_USER`: SMTP username/email
+- `SMTP_PASS`: SMTP password or app password
 
 ## Recent Changes
-- **2025-10-23**: Initial project setup in Replit environment
+- **2025-10-23**: Initial project setup and email functionality
   - Configured Vite to allow all hosts for Replit proxy
   - Set up PostgreSQL database and pushed initial schema
   - Configured workflow for automatic server startup
@@ -63,6 +67,16 @@ npm run db:push
   - Added smooth page transitions using Framer Motion
   - Connected "Get Started" button to navigate to Contact page
   - Connected "Learn More" button to navigate to About page
+  - Simplified contact form with static labels (removed floating labels)
+  - Added expandable Optional Information section with smooth transitions
+  - Created comprehensive Privacy Policy page at /privacy route
+  - Updated all locations to "Based in Estonia, Available Globally"
+  - Removed all social media references
+  - Updated all dates from 2024 to 2025
+  - Implemented email functionality with Nodemailer
+  - Created /api/contact endpoint to send form submissions to info@erisu.eu
+  - Added professional HTML email templates with branding
+  - Integrated frontend form with backend API for real email sending
 
 ## Features
 - Modern, professional business services website
