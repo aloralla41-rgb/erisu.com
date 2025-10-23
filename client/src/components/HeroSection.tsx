@@ -16,8 +16,7 @@ export default function HeroSection() {
               </span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl">
-              Erisu delivers world-class consulting, training, and digital services
-              to help your organization achieve excellence and sustainable growth.
+              Erisu is made espesially for you whenever and wherever. We are here to help you to get the best solution for your business.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/contact" asChild>
