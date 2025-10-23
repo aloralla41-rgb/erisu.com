@@ -33,8 +33,8 @@ export default function Header() {
               <Link key={item.path} href={item.path}>
                 <a>
                   <Button
-                    variant="default"
-                    className="font-medium"
+                    variant="ghost"
+                    className={`font-medium ${isActive(item.path) ? 'bg-primary text-primary-foreground' : 'hover:bg-primary hover:text-primary-foreground'}`}
                     data-testid={`link-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                   >
                     {item.label}
@@ -64,8 +64,8 @@ export default function Header() {
                 <Link key={item.path} href={item.path}>
                   <a onClick={() => setMobileMenuOpen(false)}>
                     <Button
-                      variant="default"
-                      className="w-full justify-start font-medium"
+                      variant="ghost"
+                      className={`w-full justify-start font-medium ${isActive(item.path) ? 'bg-primary text-primary-foreground' : 'hover:bg-primary hover:text-primary-foreground'}`}
                       data-testid={`link-mobile-${item.label.toLowerCase().replace(/\s+/g, '-')}`}
                     >
                       {item.label}
