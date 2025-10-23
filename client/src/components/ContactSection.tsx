@@ -91,8 +91,8 @@ export default function ContactSection() {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email Us", value: "hello@erisu.com", link: "mailto:hello@erisu.com" },
-    { icon: Phone, label: "Call Us", value: "+1 (555) 123-4567", link: "tel:+15551234567" },
+    { icon: Mail, label: "Email Us", value: "info@erisu.eu", link: "mailto:hello@erisu.com" },
+    { icon: Phone, label: "Call Us", value: "Unavailable at the moment" },
     { icon: MapPin, label: "Location", value: "Based in Estonia, Available Globally", link: "#" },
     { icon: Clock, label: "Business Hours", value: "Mon-Fri: 9AM - 6PM EET", link: "#" },
   ];

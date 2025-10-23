@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
                 Privacy Policy
               </h1>
               <p className="text-sm text-muted-foreground italic mt-1">
-                Effective Date: January 1, 2025 | Last Updated: January 1, 2025
+                Effective Date: October 24, 2025 | Last Updated: October 24, 2025
               </p>
             </div>
           </div>
