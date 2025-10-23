@@ -1,0 +1,71 @@
+# Erisu Service CMS
+
+## Overview
+Erisu Service CMS is a full-stack web application for a business services company. It features a modern, responsive website built with React, TypeScript, and Tailwind CSS on the frontend, with an Express.js backend and PostgreSQL database.
+
+## Project Structure
+- **client/**: React frontend application
+  - `src/components/`: Reusable UI components (built with Radix UI)
+  - `src/pages/`: Main page components (Home, About, Catalog, Contact)
+  - `src/hooks/`: Custom React hooks
+  - `src/lib/`: Utility functions and query client setup
+- **server/**: Express.js backend
+  - `index.ts`: Main server entry point
+  - `routes.ts`: API route handlers
+  - `db.ts`: Database connection setup
+  - `vite.ts`: Vite middleware for development
+  - `storage.ts`: Database query functions
+- **shared/**: Shared TypeScript schemas and types
+  - `schema.ts`: Drizzle ORM database schema definitions
+- **attached_assets/**: Static assets and generated images
+
+## Technology Stack
+- **Frontend**: React 18, TypeScript, Vite, Wouter (routing)
+- **UI Components**: Radix UI, Tailwind CSS, Framer Motion
+- **Backend**: Express.js, TypeScript
+- **Database**: PostgreSQL (Neon), Drizzle ORM
+- **Authentication**: Passport.js with local strategy
+- **Session Management**: express-session with PostgreSQL store
+
+## Development
+The application runs on port 5000 in development mode with:
+- Hot Module Replacement (HMR) for instant updates
+- Vite dev server integrated with Express
+- TypeScript compilation via tsx
+
+## Database
+Uses PostgreSQL with Drizzle ORM for type-safe database operations.
+
+To push schema changes:
+```bash
+npm run db:push
+```
+
+## Scripts
+- `npm run dev`: Start development server
+- `npm run build`: Build for production
+- `npm run start`: Run production server
+- `npm run check`: TypeScript type checking
+- `npm run db:push`: Push database schema changes
+
+## Environment Variables
+- `DATABASE_URL`: PostgreSQL connection string (automatically set by Replit)
+- `PORT`: Server port (default: 5000)
+- `NODE_ENV`: Environment (development/production)
+
+## Recent Changes
+- **2025-10-23**: Initial project setup in Replit environment
+  - Configured Vite to allow all hosts for Replit proxy
+  - Set up PostgreSQL database and pushed initial schema
+  - Configured workflow for automatic server startup
+  - Verified frontend is rendering correctly with all components
+
+## Features
+- Modern, professional business services website
+- Responsive design with mobile-first approach
+- Hero section with call-to-action
+- Services showcase section
+- Catalog of offerings
+- About page with company information
+- Contact form for inquiries
+- User authentication system (ready for implementation)

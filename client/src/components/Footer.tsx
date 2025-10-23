@@ -59,10 +59,8 @@ export default function Footer() {
             <ul className="space-y-2">
               {footerLinks.company.map((link, index) => (
                 <li key={index}>
-                  <Link href={link.path}>
-                    <a className="text-sm text-background/70 hover:text-background transition-colors">
-                      {link.label}
-                    </a>
+                  <Link href={link.path} className="text-sm text-background/70 hover:text-background transition-colors">
+                    {link.label}
                   </Link>
                 </li>
               ))}
