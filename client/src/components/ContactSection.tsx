@@ -3,7 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Mail, Phone, MapPin, Clock, Send, Loader2, CheckCircle2, MessageSquare, Facebook, Twitter, Linkedin, Instagram, Calendar, HelpCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, Send, Loader2, CheckCircle2, MessageSquare, HelpCircle } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { motion, AnimatePresence } from "framer-motion";
@@ -93,15 +93,8 @@ export default function ContactSection() {
   const contactInfo = [
     { icon: Mail, label: "Email Us", value: "hello@erisu.com", link: "mailto:hello@erisu.com" },
     { icon: Phone, label: "Call Us", value: "+1 (555) 123-4567", link: "tel:+15551234567" },
-    { icon: MapPin, label: "Visit Us", value: "Remote First - Available Globally", link: "#" },
-    { icon: Clock, label: "Business Hours", value: "Mon-Fri: 9AM - 6PM EST", link: "#" },
-  ];
-
-  const socialLinks = [
-    { icon: Facebook, label: "Facebook", href: "#", color: "hover:text-blue-600" },
-    { icon: Twitter, label: "Twitter", href: "#", color: "hover:text-sky-500" },
-    { icon: Linkedin, label: "LinkedIn", href: "#", color: "hover:text-blue-700" },
-    { icon: Instagram, label: "Instagram", href: "#", color: "hover:text-pink-600" },
+    { icon: MapPin, label: "Location", value: "Based in Estonia, Available Globally", link: "#" },
+    { icon: Clock, label: "Business Hours", value: "Mon-Fri: 9AM - 6PM EET", link: "#" },
   ];
 
   const services = [
@@ -420,47 +413,13 @@ export default function ContactSection() {
               </p>
             </div>
 
-            {/* Social Media */}
-            <div className="space-y-4">
-              <h4 className="font-semibold">Follow Us</h4>
-              <div className="flex gap-3">
-                {socialLinks.map((social) => (
-                  <motion.a
-                    key={social.label}
-                    href={social.href}
-                    whileHover={{ scale: 1.1, y: -2 }}
-                    whileTap={{ scale: 0.95 }}
-                    className={`h-12 w-12 rounded-lg border bg-card flex items-center justify-center transition-colors ${social.color}`}
-                    aria-label={social.label}
-                  >
-                    <social.icon className="h-5 w-5" />
-                  </motion.a>
-                ))}
-              </div>
-            </div>
-
-            {/* Quick Links */}
-            <div className="space-y-4">
-              <h4 className="font-semibold">Quick Links</h4>
-              <div className="flex flex-col gap-2">
-                <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                  <Calendar className="h-4 w-4" />
-                  Schedule a Meeting
-                </a>
-                <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                  <HelpCircle className="h-4 w-4" />
-                  Frequently Asked Questions
-                </a>
-              </div>
-            </div>
-
-            {/* Map Placeholder */}
-            <div className="relative h-64 rounded-xl overflow-hidden border bg-gradient-to-br from-primary/5 to-chart-2/5">
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center space-y-2">
-                  <MapPin className="h-12 w-12 mx-auto text-primary/30" />
-                  <p className="text-sm text-muted-foreground">Remote First Company</p>
-                  <p className="text-xs text-muted-foreground">Serving clients globally</p>
+            {/* Location Info */}
+            <div className="relative rounded-xl overflow-hidden border bg-gradient-to-br from-primary/5 to-chart-2/5 p-8">
+              <div className="text-center space-y-3">
+                <MapPin className="h-12 w-12 mx-auto text-primary" />
+                <div>
+                  <p className="text-lg font-semibold text-foreground">Based in Estonia</p>
+                  <p className="text-sm text-muted-foreground">Available Globally</p>
                 </div>
               </div>
             </div>

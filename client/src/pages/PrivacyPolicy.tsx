@@ -231,7 +231,7 @@ export default function PrivacyPolicy() {
                     <MapPin className="h-5 w-5 text-primary" />
                     <div>
                       <p className="text-sm font-medium">Location</p>
-                      <p className="text-sm text-muted-foreground">Remote First - Available Globally</p>
+                      <p className="text-sm text-muted-foreground">Based in Estonia, Available Globally</p>
                     </div>
                   </div>
                 </div>
