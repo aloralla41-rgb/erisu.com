@@ -84,40 +84,6 @@ const translations = {
       subtitle: "We're preparing something special for you",
       description: "Our service catalog is currently being developed. Check back soon to discover all the amazing solutions we have in store for your business.",
     },
-    about: {
-      title: "About Erisu",
-      subtitle: "Your Partner in Business Excellence",
-      intro: "Erisu is a modern business services company dedicated to helping organizations achieve their full potential through expert consulting, comprehensive training, and innovative digital solutions.",
-      mission: {
-        title: "Our Mission",
-        description: "We believe in empowering businesses with the tools, knowledge, and strategies they need to thrive in today's competitive landscape.",
-      },
-      approach: {
-        title: "Our Approach",
-        description: "We take a personalized approach to every client, understanding that each business has unique challenges and goals. Our team works closely with you to develop solutions that are both practical and transformative.",
-      },
-      values: {
-        title: "Our Values",
-        excellence: {
-          title: "Excellence",
-          description: "We strive for the highest quality in everything we do",
-        },
-        innovation: {
-          title: "Innovation",
-          description: "We embrace new ideas and cutting-edge solutions",
-        },
-        integrity: {
-          title: "Integrity",
-          description: "We build trust through transparency and honesty",
-        },
-        collaboration: {
-          title: "Collaboration",
-          description: "We work together with our clients to achieve success",
-        },
-      },
-      location: "Based in Estonia, Available Globally",
-      cta: "Ready to transform your business? Let's talk about how we can help.",
-    },
     contact: {
       title: "Get In Touch",
       subtitle: "Ready to transform your business? Let's discuss how we can help.",
@@ -187,6 +153,25 @@ const translations = {
       success: "Message sent successfully! We'll get back to you soon.",
       error: "Failed to send message. Please try again.",
     },
+    about: {
+      title: "About Erisu",
+      subtitle: "Welcome to Erisu - we're just getting started, and we'd love for you to be part of our journey.",
+      paragraph1: "This is our first website, and we're excited to introduce ourselves. Erisu is a new business dedicated to providing consulting and digital services to help businesses succeed.",
+      paragraph2: "While we're just starting out and don't have a long client list yet, what we do have is passion, dedication, and a genuine commitment to delivering exceptional service. We understand that choosing a new company can be uncertain, but we're here to prove ourselves through quality work and honest communication.",
+      paragraph3: "We believe in building authentic relationships with our clients from day one. As a startup ourselves, we understand the challenges businesses face, and we're eager to apply our skills and fresh perspective to help you overcome them.",
+      paragraph4: "Every great company started somewhere, and this is our beginning. We're looking for clients who are willing to grow with us, and in return, we promise to give you our absolute best effort, competitive pricing, and personalized attention that larger, established firms often can't provide.",
+      whyChooseTitle: "Why Choose Us?",
+      value1Title: "Fresh Perspective",
+      value1Desc: "We bring innovative ideas and modern approaches to solving business challenges.",
+      value2Title: "Dedicated Support",
+      value2Desc: "As a new company, every client matters to us and receives our full attention.",
+      value3Title: "Competitive Pricing",
+      value3Desc: "We offer quality services at accessible prices as we build our portfolio.",
+      value4Title: "Growth Together",
+      value4Desc: "We're building our business alongside yours, committed to mutual success.",
+      ctaTitle: "Ready to Be Our First Success Story?",
+      ctaText: "We're eager to take on new projects and prove what we can do. Let's start a conversation about how we can help your business succeed.",
+    },
     footer: {
       description: "Transforming businesses through expert consulting, training, and digital solutions.",
       company: "Company",
@@ -212,7 +197,7 @@ const translations = {
     hero: {
       title1: "Muuda oma veebileht",
       title2: "Professionaalseks",
-      subtitle: "Erisu on loodud just sinu jaoks, kus iganes ja millal iganes. Aitame sul leida parima lahenduse oma äri jaoks.",
+      subtitle: "Erisu on loodud just sinu jaoks, kus iganes ja millal iganes. Aitame sul leida parima lahenduse sinu äri jaoks.",
       getStarted: "Alusta Kohe",
       learnMore: "Loe Lähemalt",
     },
@@ -237,40 +222,6 @@ const translations = {
       comingSoon: "Tulekul Varsti",
       subtitle: "Valmistame ette midagi erilist",
       description: "Meie teenuste kataloog on hetkel väljatöötamisel. Külasta meid varsti, et avastada kõik suurepärased lahendused, mida pakume sinu äri jaoks.",
-    },
-    about: {
-      title: "Meist",
-      subtitle: "Sinu Partner Edukuses",
-      intro: "Erisu on kaasaegne äriteenuste ettevõte, mis aitab organisatsioonidel saavutada oma täit potentsiaali professionaalse nõustamise, põhjaliku koolituse ja uuenduslike digilahenduste kaudu.",
-      mission: {
-        title: "Meie Missioon",
-        description: "Usume ettevõtete võimestamisse vajalike tööriistade, teadmiste ja strateegiatega, et õnnestuda tänases konkurentsikeskkonnas.",
-      },
-      approach: {
-        title: "Meie Lähenemine",
-        description: "Kasutame igale kliendile isikupärastatud lähenemist, mõistes et igal ettevõttel on ainulaadsed väljakutsed ja eesmärgid. Meie meeskond teeb sinuga tihedat koostööd praktiliste ja muutvate lahenduste väljatöötamiseks.",
-      },
-      values: {
-        title: "Meie Väärtused",
-        excellence: {
-          title: "Tipptase",
-          description: "Püüdleme kõrgeima kvaliteedi poole kõiges, mida teeme",
-        },
-        innovation: {
-          title: "Innovatsioon",
-          description: "Omaksume uusi ideid ja kaasaegseid lahendusi",
-        },
-        integrity: {
-          title: "Ausus",
-          description: "Loome usaldust läbipaistvuse ja aususe kaudu",
-        },
-        collaboration: {
-          title: "Koostöö",
-          description: "Teeme koos klientidega tööd edu saavutamiseks",
-        },
-      },
-      location: "Asume Eestis, Teenindame Kogu Maailma",
-      cta: "Valmis muutma oma äri? Arutame, kuidas saame sind aidata.",
     },
     contact: {
       title: "Võta Ühendust",
@@ -340,6 +291,25 @@ const translations = {
       },
       success: "Sõnum edukalt saadetud! Võtame sinuga peagi ühendust.",
       error: "Sõnumi saatmine ebaõnnestus. Palun proovi uuesti.",
+    },
+    about: {
+      title: "Meist",
+      subtitle: "Tere tulemast Erisu juurde - oleme alles alustamas ja tahaksime, et sina oleksid osa meie teekonnast.",
+      paragraph1: "See on meie esimene veebisait ja oleme põnevil end tutvustada. Erisu on uus ettevõte, mis pakub konsultatsiooni- ja digiteenuseid, et aidata ettevõtetel edukaks saada.",
+      paragraph2: "Kuigi me alles alustame ja meil pole veel pikka kliendiloetelu, on meil kirg, pühendumust ja siiras soov pakkuda erakordset teenust. Mõistame, et uue ettevõtte valimine võib olla ebakindel, kuid me oleme siin, et tõestada ennast kvaliteetse töö ja ausate suhete kaudu.",
+      paragraph3: "Usume autentsete suhete loomisesse klientidega juba esimesest päevast. Olles ise idufirma, mõistame väljakutseid, millega ettevõtted silmitsi seisavad, ning oleme innukad rakendama oma oskusi ja värskeid lähenemisviise, et aidata teil neid ületada.",
+      paragraph4: "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremad väljakujunenud firmad sageli pakkuda ei suuda.",
+      whyChooseTitle: "Miks Valida Meid?",
+      value1Title: "Värske Perspektiiv",
+      value1Desc: "Toome innovaatilisi ideid ja kaasaegseid lähenemisviise äriprobleemide lahendamiseks.",
+      value2Title: "Pühendunud Tugi",
+      value2Desc: "Uue ettevõttena on meile oluline iga klient ja saab meie täieliku tähelepanu.",
+      value3Title: "Konkurentsivõimeline Hind",
+      value3Desc: "Pakume kvaliteetseid teenuseid taskukohaste hindadega, samal ajal kui ehitame oma portfelli.",
+      value4Title: "Kasvame Koos",
+      value4Desc: "Ehitame oma äri koos sinu omaga, olles pühendunud vastastikusele edule.",
+      ctaTitle: "Valmis Olema Meie Esimene Edukas Lugu?",
+      ctaText: "Oleme innukad võtma vastu uusi projekte ja tõestama, mida suudame. Alustame vestlust selle üle, kuidas saame aidata sinu äril edukaks saada.",
     },
     footer: {
       description: "Muudame ettevõtteid professionaalse nõustamise, koolituse ja digilahenduste kaudu.",

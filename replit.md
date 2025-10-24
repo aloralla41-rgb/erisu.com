@@ -69,8 +69,10 @@ npm run db:push
     - Catalog page with pricing tiers
     - Complete contact form (labels, placeholders, validation, toasts)
     - Contact information panel and response time banner
+    - About page with company introduction and "Why Choose Us" section
   - Used contextual translations rather than literal word-for-word translations
-  - About, Privacy Policy, and Terms of Service remain in English (legal/narrative content)
+  - About page now fully translated with company story and values
+  - Privacy Policy and Terms of Service remain in English (legal content)
 
 - **2025-10-23**: Initial project setup and email functionality
   - Configured Vite to allow all hosts for Replit proxy

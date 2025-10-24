@@ -1,20 +1,24 @@
+import { useLanguage } from "@/contexts/LanguageContext";
+
 export default function AboutSection() {
+  const { t } = useLanguage();
+
   const values = [
     {
-      title: "Fresh Perspective",
-      description: "We bring innovative ideas and modern approaches to solving business challenges.",
+      title: t("about.value1Title"),
+      description: t("about.value1Desc"),
     },
     {
-      title: "Dedicated Support",
-      description: "As a new company, every client matters to us and receives our full attention.",
+      title: t("about.value2Title"),
+      description: t("about.value2Desc"),
     },
     {
-      title: "Competitive Pricing",
-      description: "We offer quality services at accessible prices as we build our portfolio.",
+      title: t("about.value3Title"),
+      description: t("about.value3Desc"),
     },
     {
-      title: "Growth Together",
-      description: "We're building our business alongside yours, committed to mutual success.",
+      title: t("about.value4Title"),
+      description: t("about.value4Desc"),
     },
   ];
 
@@ -23,44 +27,35 @@ export default function AboutSection() {
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16 space-y-6">
           <h2 className="text-4xl lg:text-5xl font-bold tracking-tight" data-testid="text-about-heading">
-            About Erisu
+            {t("about.title")}
           </h2>
           <p className="text-xl text-muted-foreground">
-            Welcome to Erisu - we're just getting started, and we'd love for you to be part of our journey.
+            {t("about.subtitle")}
           </p>
         </div>
 
         <div className="space-y-8 mb-16">
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              This is our first website, and we're excited to introduce ourselves. Erisu is a new business
-              dedicated to providing consulting and digital services to help businesses succeed.
+              {t("about.paragraph1")}
             </p>
             
             <p className="text-lg text-muted-foreground leading-relaxed">
-              While we're just starting out and don't have a long client list yet, what we do have is
-              passion, dedication, and a genuine commitment to delivering exceptional service. We understand
-              that choosing a new company can be uncertain, but we're here to prove ourselves through
-              quality work and honest communication.
+              {t("about.paragraph2")}
             </p>
             
             <p className="text-lg text-muted-foreground leading-relaxed">
-              We believe in building authentic relationships with our clients from day one. As a startup
-              ourselves, we understand the challenges businesses face, and we're eager to apply our skills
-              and fresh perspective to help you overcome them.
+              {t("about.paragraph3")}
             </p>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Every great company started somewhere, and this is our beginning. We're looking for clients
-              who are willing to grow with us, and in return, we promise to give you our absolute best
-              effort, competitive pricing, and personalized attention that larger, established firms often
-              can't provide.
+              {t("about.paragraph4")}
             </p>
           </div>
         </div>
 
         <div className="mb-16">
-          <h3 className="text-2xl font-bold text-center mb-8">Why Choose Us?</h3>
+          <h3 className="text-2xl font-bold text-center mb-8">{t("about.whyChooseTitle")}</h3>
           <div className="grid md:grid-cols-2 gap-6">
             {values.map((value, index) => (
               <div
@@ -76,10 +71,9 @@ export default function AboutSection() {
         </div>
 
         <div className="text-center p-8 rounded-lg bg-primary/5 border border-primary/20">
-          <h3 className="text-2xl font-bold mb-4">Ready to Be Our First Success Story?</h3>
+          <h3 className="text-2xl font-bold mb-4">{t("about.ctaTitle")}</h3>
           <p className="text-lg text-muted-foreground mb-6">
-            We're eager to take on new projects and prove what we can do. Let's start a conversation
-            about how we can help your business succeed.
+            {t("about.ctaText")}
           </p>
         </div>
       </div>
