@@ -128,6 +128,7 @@ const translations = {
       services: {
         consulting: "Business Consulting",
         digital: "Digital Solutions",
+        website: "Website Building",
         other: "Other Services",
       },
       info: {
@@ -258,6 +259,7 @@ const translations = {
       services: {
         consulting: "Ärikonsultatsioon",
         digital: "Digiteenused",
+        website: "Veebilehe Loomine",
         other: "Muud Teenused",
       },
       info: {

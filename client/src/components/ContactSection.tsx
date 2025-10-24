@@ -122,6 +122,7 @@ export default function ContactSection() {
   const services = [
     t("contact.services.consulting"),
     t("contact.services.digital"),
+    t("contact.services.website"),
     t("contact.services.other"),
   ];
 
