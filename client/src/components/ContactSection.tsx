@@ -6,10 +6,12 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Mail, Phone, MapPin, Clock, Send, Loader2, CheckCircle2, MessageSquare, HelpCircle } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function ContactSection() {
   const { toast } = useToast();
+  const { t } = useLanguage();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [showOptional, setShowOptional] = useState(false);
@@ -42,11 +44,11 @@ export default function ContactSection() {
   const validateForm = () => {
     const newErrors: Record<string, string> = {};
     
-    if (!formData.name.trim()) newErrors.name = "Name is required";
-    if (!formData.email.trim()) newErrors.email = "Email is required";
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) newErrors.email = "Invalid email format";
-    if (!formData.message.trim()) newErrors.message = "Message is required";
-    if (!formData.privacy) newErrors.privacy = "You must accept the privacy policy";
+    if (!formData.name.trim()) newErrors.name = t("contact.form.errors.nameRequired");
+    if (!formData.email.trim()) newErrors.email = t("contact.form.errors.emailRequired");
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email)) newErrors.email = t("contact.form.errors.emailInvalid");
+    if (!formData.message.trim()) newErrors.message = t("contact.form.errors.messageRequired");
+    if (!formData.privacy) newErrors.privacy = t("contact.form.errors.privacyRequired");
     
     setErrors(newErrors);
     return Object.keys(newErrors).length === 0;
@@ -57,8 +59,8 @@ export default function ContactSection() {
     
     if (!validateForm()) {
       toast({
-        title: "Validation Error",
-        description: "Please check the form for errors.",
+        title: t("contact.form.validationError"),
+        description: t("contact.form.validationMessage"),
         variant: "destructive",
       });
       return;
@@ -92,8 +94,8 @@ export default function ContactSection() {
       setSubmitted(true);
       
       toast({
-        title: "Message Sent Successfully!",
-        description: data.message || "We'll get back to you within 24 hours.",
+        title: t("contact.form.successTitle"),
+        description: data.message || t("contact.form.successMessage"),
       });
 
       // Reset form after 3 seconds
@@ -104,27 +106,24 @@ export default function ContactSection() {
     } catch (error) {
       setIsSubmitting(false);
       toast({
-        title: "Failed to Send Message",
-        description: error instanceof Error ? error.message : "Please try again later or email us directly at info@erisu.eu",
+        title: t("contact.form.failedTitle"),
+        description: error instanceof Error ? error.message : t("contact.form.failedMessage"),
         variant: "destructive",
       });
     }
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email Us", value: "info@erisu.eu", link: "mailto:hello@erisu.com" },
-    { icon: Phone, label: "Call Us", value: "Unavailable at the moment" },
-    { icon: MapPin, label: "Location", value: "Based in Estonia, Available Globally", link: "#" },
-    { icon: Clock, label: "Business Hours", value: "Mon-Fri: 9AM - 6PM EET", link: "#" },
+    { icon: Mail, label: t("contact.info.email"), value: "info@erisu.eu", link: "mailto:info@erisu.eu" },
+    { icon: MapPin, label: t("contact.info.location"), value: t("contact.info.locationText"), link: "#" },
+    { icon: Clock, label: t("contact.info.hours"), value: t("contact.info.hoursText"), link: "#" },
   ];
 
   const services = [
-    "Business Consulting",
-    "Digital Transformation",
-    "Training & Development",
-    "Technology Solutions",
-    "Process Optimization",
-    "Other / Not Sure"
+    t("contact.services.consulting"),
+    t("contact.services.training"),
+    t("contact.services.digital"),
+    t("contact.services.other"),
   ];
 
   return (
@@ -141,15 +140,11 @@ export default function ContactSection() {
           className="text-center mb-16 space-y-4"
         >
           <h2 className="text-4xl lg:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-chart-2 bg-clip-text text-transparent" data-testid="text-contact-heading">
-            Get In Touch
+            {t("contact.title")}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Ready to start your journey with us? We'd love to hear from you.
+            {t("contact.subtitle")}
           </p>
-          <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground">
-            <MessageSquare className="h-4 w-4 text-primary" />
-            <span className="font-medium">We respond within 24 hours on business days</span>
-          </div>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -177,9 +172,9 @@ export default function ContactSection() {
                     >
                       <CheckCircle2 className="h-20 w-20 text-green-500 mx-auto mb-4" />
                     </motion.div>
-                    <h3 className="text-2xl font-bold mb-2">Message Sent!</h3>
+                    <h3 className="text-2xl font-bold mb-2">{t("contact.form.successTitle")}</h3>
                     <p className="text-muted-foreground">
-                      Thank you for reaching out. We'll get back to you soon.
+                      {t("contact.form.successMessage")}
                     </p>
                   </motion.div>
                 ) : (
@@ -193,14 +188,14 @@ export default function ContactSection() {
                     {/* Full Name */}
                     <div className="space-y-1.5">
                       <label htmlFor="name" className="text-sm font-medium">
-                        Full Name <span className="text-red-500">*</span>
+                        {t("contact.form.name")} <span className="text-red-500">*</span>
                       </label>
                       <Input
                         id="name"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         className={`h-10 ${errors.name ? "border-red-500 focus-visible:ring-red-500" : ""}`}
-                        placeholder="John Doe"
+                        placeholder={t("contact.form.namePlaceholder")}
                         data-testid="input-name"
                       />
                       {errors.name && <p className="text-xs text-red-500">{errors.name}</p>}
@@ -209,7 +204,7 @@ export default function ContactSection() {
                     {/* Email */}
                     <div className="space-y-1.5">
                       <label htmlFor="email" className="text-sm font-medium">
-                        Email <span className="text-red-500">*</span>
+                        {t("contact.form.email")} <span className="text-red-500">*</span>
                       </label>
                       <Input
                         id="email"
@@ -217,7 +212,7 @@ export default function ContactSection() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         className={`h-10 ${errors.email ? "border-red-500 focus-visible:ring-red-500" : ""}`}
-                        placeholder="john@example.com"
+                        placeholder={t("contact.form.emailPlaceholder")}
                         data-testid="input-email"
                       />
                       {errors.email && <p className="text-xs text-red-500">{errors.email}</p>}
@@ -226,7 +221,7 @@ export default function ContactSection() {
                     {/* Message */}
                     <div className="space-y-1.5">
                       <label htmlFor="message" className="text-sm font-medium">
-                        Your Message <span className="text-red-500">*</span>
+                        {t("contact.form.message")} <span className="text-red-500">*</span>
                       </label>
                       <Textarea
                         id="message"
@@ -234,7 +229,7 @@ export default function ContactSection() {
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         className={`resize-none ${errors.message ? "border-red-500 focus-visible:ring-red-500" : ""}`}
-                        placeholder="Tell us about your needs..."
+                        placeholder={t("contact.form.messagePlaceholder")}
                         data-testid="input-message"
                       />
                       {errors.message && <p className="text-xs text-red-500">{errors.message}</p>}
@@ -258,7 +253,7 @@ export default function ContactSection() {
                               className="w-full h-10 text-sm border-dashed hover:border-solid hover:bg-primary/5"
                             >
                               <HelpCircle className="h-4 w-4 mr-2" />
-                              Optional Information
+                              {t("contact.form.optionalInfo")}
                             </Button>
                           </motion.div>
                         ) : (
@@ -271,7 +266,7 @@ export default function ContactSection() {
                             className="space-y-4 overflow-hidden"
                           >
                             <div className="flex items-center justify-between pb-2 border-b">
-                              <span className="text-sm font-medium text-muted-foreground">Optional Information</span>
+                              <span className="text-sm font-medium text-muted-foreground">{t("contact.form.optionalInfo")}</span>
                               <Button
                                 type="button"
                                 variant="ghost"
@@ -279,14 +274,14 @@ export default function ContactSection() {
                                 onClick={handleOptionalToggle}
                                 className="h-7 text-xs"
                               >
-                                Hide
+                                {t("contact.form.hide")}
                               </Button>
                             </div>
 
                             {/* Phone */}
                             <div className="space-y-1.5">
                               <label htmlFor="phone" className="text-sm font-medium text-muted-foreground">
-                                Phone Number
+                                {t("contact.form.phoneLabel")}
                               </label>
                               <Input
                                 id="phone"
@@ -294,7 +289,7 @@ export default function ContactSection() {
                                 value={formData.phone}
                                 onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                 className="h-10"
-                                placeholder="+1 (555) 123-4567"
+                                placeholder={t("contact.form.phonePlaceholder")}
                                 data-testid="input-phone"
                               />
                             </div>
@@ -302,14 +297,14 @@ export default function ContactSection() {
                             {/* Company */}
                             <div className="space-y-1.5">
                               <label htmlFor="company" className="text-sm font-medium text-muted-foreground">
-                                Company / Organization
+                                {t("contact.form.companyLabel")}
                               </label>
                               <Input
                                 id="company"
                                 value={formData.company}
                                 onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                                 className="h-10"
-                                placeholder="Your company name"
+                                placeholder={t("contact.form.companyPlaceholder")}
                                 data-testid="input-company"
                               />
                             </div>
@@ -317,11 +312,11 @@ export default function ContactSection() {
                             {/* Service */}
                             <div className="space-y-1.5">
                               <label className="text-sm font-medium text-muted-foreground">
-                                Service Interested In
+                                {t("contact.form.serviceLabel")}
                               </label>
                               <Select value={formData.service} onValueChange={(value) => setFormData({ ...formData, service: value })}>
                                 <SelectTrigger className="w-full h-10" data-testid="select-service">
-                                  <SelectValue placeholder="Select a service..." />
+                                  <SelectValue placeholder={t("contact.form.serviceSelect")} />
                                 </SelectTrigger>
                                 <SelectContent>
                                   {services.map((service) => (
@@ -347,7 +342,7 @@ export default function ContactSection() {
                         data-testid="checkbox-privacy"
                       />
                       <label htmlFor="privacy" className="text-xs text-muted-foreground leading-relaxed cursor-pointer">
-                        I agree to the <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">Privacy Policy</a> and consent to being contacted
+                        {t("contact.form.privacyText")} <a href="/privacy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">{t("contact.form.privacyLink")}</a> {t("contact.form.privacyConsent")}
                       </label>
                     </div>
                     {errors.privacy && <p className="text-xs text-red-500 pl-7">{errors.privacy}</p>}
@@ -358,7 +353,7 @@ export default function ContactSection() {
                         <CheckCircle2 className="h-3 w-3 text-primary" />
                       </div>
                       <p className="text-xs text-muted-foreground leading-relaxed">
-                        All of your information is secured and not publicly available to anyone other than us.
+                        {t("contact.form.securityNote")}
                       </p>
                     </div>
 
@@ -372,12 +367,12 @@ export default function ContactSection() {
                       {isSubmitting ? (
                         <>
                           <Loader2 className="h-5 w-5 mr-2 animate-spin" />
-                          Sending...
+                          {t("contact.form.sending")}
                         </>
                       ) : (
                         <>
                           <Send className="h-5 w-5 mr-2" />
-                          Send Message
+                          {t("contact.form.submit")}
                         </>
                       )}
                     </Button>
@@ -396,9 +391,9 @@ export default function ContactSection() {
           >
             {/* Contact Methods */}
             <div className="space-y-6">
-              <h3 className="text-2xl font-bold">Contact Information</h3>
+              <h3 className="text-2xl font-bold">{t("contact.info.title")}</h3>
               <p className="text-muted-foreground">
-                Multiple ways to reach us. Choose what works best for you.
+                {t("contact.info.description")}
               </p>
               
               <div className="space-y-4">
@@ -426,22 +421,11 @@ export default function ContactSection() {
             <div className="p-6 rounded-xl bg-gradient-to-br from-primary/10 to-chart-2/10 border border-primary/20">
               <div className="flex items-center gap-3 mb-3">
                 <Clock className="h-6 w-6 text-primary" />
-                <h4 className="font-semibold text-lg">Quick Response Guaranteed</h4>
+                <h4 className="font-semibold text-lg">{t("contact.info.responseTitle")}</h4>
               </div>
               <p className="text-sm text-muted-foreground">
-                We value your time. Expect a response within 24 hours on business days. Urgent matters? Call us directly.
+                {t("contact.info.responseText")}
               </p>
-            </div>
-
-            {/* Location Info */}
-            <div className="relative rounded-xl overflow-hidden border bg-gradient-to-br from-primary/5 to-chart-2/5 p-8">
-              <div className="text-center space-y-3">
-                <MapPin className="h-12 w-12 mx-auto text-primary" />
-                <div>
-                  <p className="text-lg font-semibold text-foreground">Based in Estonia</p>
-                  <p className="text-sm text-muted-foreground">Available Globally</p>
-                </div>
-              </div>
             </div>
           </motion.div>
         </div>

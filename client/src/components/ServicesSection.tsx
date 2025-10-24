@@ -1,41 +1,37 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Target, Users, Zap, Shield, TrendingUp, Lightbulb } from "lucide-react";
-
-const services = [
-  
-
-  {
-    icon: Zap,
-    title: "Digital Transformation",
-    description: "End-to-end digital solutions to modernize your operations and enhance customer experiences.",
-  },
-  {
-    icon: Shield,
-    title: "Risk Management",
-    description: "Proactive strategies to identify, estimate and website risks effectively.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Performance Optimization",
-    description: "Data-driven insights and solutions to optimize processes and boost operational efficiency.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Innovation Advisory",
-    description: "Creative problem-solving and innovation frameworks to keep you ahead of the competition.",
-  },
-];
+import { Zap, Shield, TrendingUp, Lightbulb, Users, Target } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function ServicesSection() {
+  const { t } = useLanguage();
+  
+  const services = [
+    {
+      icon: Users,
+      title: t("services.consulting.title"),
+      description: t("services.consulting.description"),
+    },
+    {
+      icon: Target,
+      title: t("services.training.title"),
+      description: t("services.training.description"),
+    },
+    {
+      icon: Zap,
+      title: t("services.digital.title"),
+      description: t("services.digital.description"),
+    },
+  ];
+  
   return (
     <section className="py-20 px-6 lg:px-8 bg-muted/30">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl font-bold tracking-tight" data-testid="text-services-heading">
-            Our Services
+            {t("services.title")}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Comprehensive solutions tailored to your business needs
+            {t("services.subtitle")}
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

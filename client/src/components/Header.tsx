@@ -1,17 +1,19 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Languages } from "lucide-react";
 import { useState } from "react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { language, toggleLanguage, t } = useLanguage();
 
   const navItems = [
-    { label: "Service", path: "/" },
-    { label: "About", path: "/about" },
-    { label: "Catalog", path: "/catalog" },
-    { label: "Get In Touch", path: "/contact" },
+    { label: t("nav.service"), path: "/" },
+    { label: t("nav.about"), path: "/about" },
+    { label: t("nav.catalog"), path: "/catalog" },
+    { label: t("nav.contact"), path: "/contact" },
   ];
 
   const isActive = (path: string) => location === path;
@@ -42,6 +44,16 @@ export default function Header() {
 
           <div className="flex items-center gap-2">
             <Button
+              variant="outline"
+              size="sm"
+              onClick={toggleLanguage}
+              className="hidden md:flex items-center gap-2 font-medium hover:bg-primary hover:text-primary-foreground transition-all"
+              data-testid="button-language-toggle"
+            >
+              <Languages className="h-4 w-4" />
+              {language === "en" ? "EST" : "ENG"}
+            </Button>
+            <Button
               variant="ghost"
               size="icon"
               className="md:hidden"
@@ -68,6 +80,18 @@ export default function Header() {
                   </Button>
                 </Link>
               ))}
+              <Button
+                variant="outline"
+                className="w-full justify-start font-medium mt-2"
+                onClick={() => {
+                  toggleLanguage();
+                  setMobileMenuOpen(false);
+                }}
+                data-testid="button-mobile-language-toggle"
+              >
+                <Languages className="h-4 w-4 mr-2" />
+                {language === "en" ? "Eesti keel" : "English"}
+              </Button>
             </div>
           </nav>
         )}

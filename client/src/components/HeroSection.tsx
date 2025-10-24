@@ -1,33 +1,36 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
+import { useLanguage } from "@/contexts/LanguageContext";
 import heroImage from "@assets/generated_images/Hero_collaboration_workspace_image_79cb7770.png";
 
 export default function HeroSection() {
+  const { t } = useLanguage();
+  
   return (
     <section className="relative min-h-[80vh] flex items-center py-20 px-6 lg:px-8">
       <div className="max-w-7xl mx-auto w-full">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <h1 className="text-5xl lg:text-6xl font-bold tracking-tight">
-              Transform your website with{" "}
+              {t("hero.title1")}{" "}
               <span className="bg-gradient-to-r from-primary to-chart-2 bg-clip-text text-transparent">
-                Expert Solutions
+                {t("hero.title2")}
               </span>
             </h1>
             <p className="text-lg text-muted-foreground max-w-xl">
-              Erisu is made espesially for you whenever and wherever. We are here to help you to get the best solution for your business.
+              {t("hero.subtitle")}
             </p>
             <div className="flex flex-wrap gap-4">
               <Link href="/contact" asChild>
                 <Button size="lg" className="gap-2 transition-transform hover:scale-105" data-testid="button-get-started">
-                  Get Started
+                  {t("hero.getStarted")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
               <Link href="/about" asChild>
                 <Button size="lg" variant="outline" className="transition-transform hover:scale-105" data-testid="button-learn-more">
-                  Learn More
+                  {t("hero.learnMore")}
                 </Button>
               </Link>
             </div>

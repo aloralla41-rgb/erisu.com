@@ -1,16 +1,19 @@
 import { Link } from "wouter";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Footer() {
+  const { t } = useLanguage();
+  
   const footerLinks = {
     company: [
-      { label: "About Us", path: "/about" },
-      { label: "Our Services", path: "/" },
-      { label: "Catalog", path: "/catalog" },
-      { label: "Contact", path: "/contact" },
+      { label: t("footer.links.aboutUs"), path: "/about" },
+      { label: t("footer.links.services"), path: "/" },
+      { label: t("footer.links.catalog"), path: "/catalog" },
+      { label: t("footer.links.contact"), path: "/contact" },
     ],
     legal: [
-      { label: "Privacy Policy", path: "/privacy" },
-      { label: "Terms of Service", path: "/terms" },
+      { label: t("footer.links.privacy"), path: "/privacy" },
+      { label: t("footer.links.terms"), path: "/terms" },
     ],
   };
 
@@ -23,13 +26,12 @@ export default function Footer() {
               Erisu
             </div>
             <p className="text-sm text-background/80">
-              Transforming businesses through expert consulting, training, and digital
-              solutions.
+              {t("footer.description")}
             </p>
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Company</h3>
+            <h3 className="font-semibold mb-4">{t("footer.company")}</h3>
             <ul className="space-y-2">
               {footerLinks.company.map((link, index) => (
                 <li key={index}>
@@ -42,7 +44,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4">Legal</h3>
+            <h3 className="font-semibold mb-4">{t("footer.legal")}</h3>
             <ul className="space-y-2">
               {footerLinks.legal.map((link, index) => (
                 <li key={index}>
@@ -59,7 +61,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-background/20 pt-8 text-center text-sm text-background/60">
-          <p>&copy; {new Date().getFullYear()} Erisu. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {t("footer.copyright")}</p>
         </div>
       </div>
     </footer>

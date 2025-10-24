@@ -34,7 +34,7 @@ export default function AboutSection() {
           <div className="prose prose-lg max-w-none">
             <p className="text-lg text-muted-foreground leading-relaxed">
               This is our first website, and we're excited to introduce ourselves. Erisu is a new business
-              dedicated to providing consulting, training, and digital services to help businesses succeed.
+              dedicated to providing consulting and digital services to help businesses succeed.
             </p>
             
             <p className="text-lg text-muted-foreground leading-relaxed">
