@@ -285,7 +285,7 @@ const translations = {
         location: "Asukoht",
         locationText: "Asume Eestis, Teenindame Kogu Maailma",
         hours: "Lahtiolekuajad",
-        hoursText: "Esmaspäev - Reede: 9:00 - 18:00 EET",
+        hoursText: "Esmaspäev - Reede: 12:00 - 18:00 EET",
       },
       success: "Sõnum edukalt saadetud! Võtame sinuga peagi ühendust.",
       error: "Sõnumi saatmine ebaõnnestus. Palun proovi uuesti.",
