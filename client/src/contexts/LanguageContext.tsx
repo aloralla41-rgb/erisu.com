@@ -257,7 +257,7 @@ const translations = {
         },
       },
       services: {
-        consulting: "Ärikonsultatsioon",
+        consulting: "Konsultatsioon",
         digital: "Digiteenused",
         website: "Veebilehe Loomine",
         other: "Muud Teenused",
