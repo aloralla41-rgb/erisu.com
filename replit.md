@@ -58,6 +58,20 @@ npm run db:push
 - `SMTP_PASS`: SMTP password or app password
 
 ## Recent Changes
+- **2025-10-24**: Bilingual language support (Estonian/English)
+  - Implemented LanguageContext with React Context API for global language state
+  - Created comprehensive translation files with natural Estonian translations
+  - Added language toggle button in header (EST/ENG)
+  - Translated all user-facing content across entire website:
+    - Header navigation and footer links
+    - Hero section and call-to-action buttons
+    - Services section descriptions
+    - Catalog page with pricing tiers
+    - Complete contact form (labels, placeholders, validation, toasts)
+    - Contact information panel and response time banner
+  - Used contextual translations rather than literal word-for-word translations
+  - About, Privacy Policy, and Terms of Service remain in English (legal/narrative content)
+
 - **2025-10-23**: Initial project setup and email functionality
   - Configured Vite to allow all hosts for Replit proxy
   - Set up PostgreSQL database and pushed initial schema
@@ -79,11 +93,13 @@ npm run db:push
   - Integrated frontend form with backend API for real email sending
 
 ## Features
+- **Bilingual support**: Full Estonian and English translations with language toggle
 - Modern, professional business services website
 - Responsive design with mobile-first approach
 - Hero section with call-to-action
 - Services showcase section
-- Catalog of offerings
+- Catalog of offerings with pricing tiers
 - About page with company information
-- Contact form for inquiries
+- Contact form for inquiries (sends to info@erisu.eu)
+- Privacy Policy and Terms of Service pages
 - User authentication system (ready for implementation)
