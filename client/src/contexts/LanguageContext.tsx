@@ -73,6 +73,10 @@ const translations = {
         title: "Digital Solutions",
         description: "Cutting-edge technology to drive your business forward",
       },
+      website: {
+        title: "Website Building",
+        description: "Custom websites designed and built for your business",
+      },
     },
     catalog: {
       title: "Our Catalog",
@@ -207,6 +211,10 @@ const translations = {
         title: "Digiteenused",
         description: "Kaasaegsed tehnoloogiad ettevõtte arendamiseks",
       },
+      website: {
+        title: "Veebilehe Loomine",
+        description: "Kohandatud veebilehed sinu äri jaoks",
+      },
     },
     catalog: {
       title: "Meie Kataloog",
@@ -288,7 +296,7 @@ const translations = {
       paragraph1: "See on meie esimene veebisait ja oleme põnevil end tutvustada. Erisu on uus ettevõte, mis pakub konsultatsiooni- ja digiteenuseid, et aidata ettevõtetel edukaks saada.",
       paragraph2: "Kuigi me alles alustame ja meil pole veel pikka ajalugu, on meil kirg, pühendumus ja siiras soov pakkuda erakordselt erilist teenust. Mõistame, et uue ettevõtte valimine võib olla raske, kuid me oleme siin, et tõestada ennast kvaliteetse töö ja ausate suhete kaudu.",
       paragraph3: "Usume autentsete suhete loomisesse klientidega juba esimesest päevast. Olles ise uus firma, mõistame väljakutseid, millega ettevõtted silmitsi seisavad, ning oleme innukad kasutama oma oskusi ja värskeid lähenemisviise, et aidata teid.",
-      paragraph4: "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremad firmad sageli pakkuda ei suuda.",
+      paragraph4: "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremadadd firmad sageli pakkuda ei suuda.",
       whyChooseTitle: "Miks Valida Meid?",
       value1Title: "Värske Perspektiiv",
       value1Desc: "Toome innovaatilisi ideid ja kaasaegseid lähenemisviise äriprobleemide lahendamiseks.",

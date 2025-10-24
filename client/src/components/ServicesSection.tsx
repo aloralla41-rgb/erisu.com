@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Zap, Shield, TrendingUp, Lightbulb, Users, Target } from "lucide-react";
+import { Zap, Shield, TrendingUp, Lightbulb, Users, Target, Globe } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function ServicesSection() {
@@ -15,6 +15,11 @@ export default function ServicesSection() {
       icon: Zap,
       title: t("services.digital.title"),
       description: t("services.digital.description"),
+    },
+    {
+      icon: Globe,
+      title: t("services.website.title"),
+      description: t("services.website.description"),
     },
   ];
   
