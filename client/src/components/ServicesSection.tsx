@@ -12,11 +12,6 @@ export default function ServicesSection() {
       description: t("services.consulting.description"),
     },
     {
-      icon: Target,
-      title: t("services.training.title"),
-      description: t("services.training.description"),
-    },
-    {
       icon: Zap,
       title: t("services.digital.title"),
       description: t("services.digital.description"),

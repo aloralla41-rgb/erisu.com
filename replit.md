@@ -99,7 +99,7 @@ npm run db:push
 - Modern, professional business services website
 - Responsive design with mobile-first approach
 - Hero section with call-to-action
-- Services showcase section
+- Services showcase section (Consulting and Digital Solutions)
 - Catalog of offerings with pricing tiers
 - About page with company information
 - Contact form for inquiries (sends to info@erisu.eu)

@@ -69,10 +69,6 @@ const translations = {
         title: "Consulting",
         description: "Strategic guidance to optimize your business processes",
       },
-      training: {
-        title: "Training",
-        description: "Expert-led programs to upskill your team",
-      },
       digital: {
         title: "Digital Solutions",
         description: "Cutting-edge technology to drive your business forward",
@@ -129,7 +125,6 @@ const translations = {
       },
       services: {
         consulting: "Business Consulting",
-        training: "Training Programs",
         digital: "Digital Solutions",
         other: "Other Services",
       },
@@ -173,7 +168,7 @@ const translations = {
       ctaText: "We're eager to take on new projects and prove what we can do. Let's start a conversation about how we can help your business succeed.",
     },
     footer: {
-      description: "Transforming businesses through expert consulting, training, and digital solutions.",
+      description: "Transforming businesses through expert consulting and digital solutions.",
       company: "Company",
       legal: "Legal",
       links: {
@@ -207,10 +202,6 @@ const translations = {
       consulting: {
         title: "Konsultatsioon",
         description: "Strateegiline nõustamine äriprotsesside optimeerimiseks",
-      },
-      training: {
-        title: "Koolitus",
-        description: "Professionaalsed programmid meeskonna oskuste arendamiseks",
       },
       digital: {
         title: "Digiteenused",
@@ -268,7 +259,6 @@ const translations = {
       },
       services: {
         consulting: "Ärikonsultatsioon",
-        training: "Koolitusprogrammid",
         digital: "Digiteenused",
         other: "Muud Teenused",
       },
@@ -296,9 +286,9 @@ const translations = {
       title: "Meist",
       subtitle: "Tere tulemast Erisu juurde - oleme alles alustamas ja tahaksime, et sina oleksid osa meie teekonnast.",
       paragraph1: "See on meie esimene veebisait ja oleme põnevil end tutvustada. Erisu on uus ettevõte, mis pakub konsultatsiooni- ja digiteenuseid, et aidata ettevõtetel edukaks saada.",
-      paragraph2: "Kuigi me alles alustame ja meil pole veel pikka kliendiloetelu, on meil kirg, pühendumust ja siiras soov pakkuda erakordset teenust. Mõistame, et uue ettevõtte valimine võib olla ebakindel, kuid me oleme siin, et tõestada ennast kvaliteetse töö ja ausate suhete kaudu.",
-      paragraph3: "Usume autentsete suhete loomisesse klientidega juba esimesest päevast. Olles ise idufirma, mõistame väljakutseid, millega ettevõtted silmitsi seisavad, ning oleme innukad rakendama oma oskusi ja värskeid lähenemisviise, et aidata teil neid ületada.",
-      paragraph4: "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremad väljakujunenud firmad sageli pakkuda ei suuda.",
+      paragraph2: "Kuigi me alles alustame ja meil pole veel pikka ajalugu, on meil kirg, pühendumus ja siiras soov pakkuda erakordselt erilist teenust. Mõistame, et uue ettevõtte valimine võib olla raske, kuid me oleme siin, et tõestada ennast kvaliteetse töö ja ausate suhete kaudu.",
+      paragraph3: "Usume autentsete suhete loomisesse klientidega juba esimesest päevast. Olles ise uus firma, mõistame väljakutseid, millega ettevõtted silmitsi seisavad, ning oleme innukad kasutama oma oskusi ja värskeid lähenemisviise, et aidata teid.",
+      paragraph4: "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremad firmad sageli pakkuda ei suuda.",
       whyChooseTitle: "Miks Valida Meid?",
       value1Title: "Värske Perspektiiv",
       value1Desc: "Toome innovaatilisi ideid ja kaasaegseid lähenemisviise äriprobleemide lahendamiseks.",
@@ -312,7 +302,7 @@ const translations = {
       ctaText: "Oleme innukad võtma vastu uusi projekte ja tõestama, mida suudame. Alustame vestlust selle üle, kuidas saame aidata sinu äril edukaks saada.",
     },
     footer: {
-      description: "Muudame ettevõtteid professionaalse nõustamise, koolituse ja digilahenduste kaudu.",
+      description: "Muudame ettevõtteid professionaalse nõustamise ja digilahenduste kaudu.",
       company: "Ettevõte",
       legal: "Juriidiline",
       links: {
