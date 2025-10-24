@@ -105,8 +105,6 @@ const translations = {
         phoneLabel: "Phone Number",
         phonePlaceholder: "+1 (555) 123-4567",
         serviceLabel: "Service Interested In",
-        budget: "Budget Range",
-        budgetSelect: "Select budget range",
         submit: "Send Message",
         sending: "Sending...",
         successTitle: "Message Sent!",
@@ -131,12 +129,6 @@ const translations = {
         consulting: "Business Consulting",
         digital: "Digital Solutions",
         other: "Other Services",
-      },
-      budgets: {
-        small: "Less than €5,000",
-        medium: "€5,000 - €20,000",
-        large: "€20,000 - €50,000",
-        enterprise: "€50,000+",
       },
       info: {
         title: "Contact Information",
@@ -243,8 +235,6 @@ const translations = {
         phoneLabel: "Telefoninumber",
         phonePlaceholder: "+372 5xxx xxxx",
         serviceLabel: "Huvipakkuv Teenus",
-        budget: "Eelarve",
-        budgetSelect: "Vali eelarve",
         submit: "Saada Sõnum",
         sending: "Saadan...",
         successTitle: "Sõnum Saadetud!",
@@ -269,12 +259,6 @@ const translations = {
         consulting: "Ärikonsultatsioon",
         digital: "Digiteenused",
         other: "Muud Teenused",
-      },
-      budgets: {
-        small: "Alla €5,000",
-        medium: "€5,000 - €20,000",
-        large: "€20,000 - €50,000",
-        enterprise: "€50,000+",
       },
       info: {
         title: "Kontaktandmed",
