@@ -195,7 +195,7 @@ const translations = {
     },
     services: {
       title: "Meie Teenused",
-      subtitle: "Terviklikud lahendused sinu vajadustele",
+      subtitle: "Parimad lahendused sinu vajadustele",
       consulting: {
         title: "Konsultatsioon",
         description: "Strateegiline nõustamine äriprotsesside optimeerimiseks",
@@ -211,7 +211,7 @@ const translations = {
     },
     catalog: {
       title: "Meie Kataloog",
-      comingSoon: "Tulekul Varsti",
+      comingSoon: "Varsti tulekul",
       subtitle: "Valmistame ette midagi erilist",
       description: "Meie teenuste kataloog on hetkel väljatöötamisel. Külasta meid varsti, et avastada kõik suurepärased lahendused, mida pakume sinu äri jaoks.",
     },
@@ -266,7 +266,7 @@ const translations = {
         title: "Kontaktandmed",
         description: "Mitmed viisid meiega ühenduse saamiseks. Vali endale sobiv.",
         responseTitle: "Kiire Vastus Garanteeritud",
-        responseText: "Hindame su aega. Ootame vastust 24 tunni jooksul tööpäevadel. Kiireloomulised küsimused? Helista otse.",
+        responseText: "Hindame su aega. Saate vastuse 24 tunni jooksul tööpäevadel. Kiired küsimused? Helista kohe.",
         email: "E-post",
         location: "Asukoht",
         locationText: "Asume Eestis, Teenindame Kogu Maailma",
