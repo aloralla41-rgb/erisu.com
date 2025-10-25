@@ -1,6 +1,7 @@
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes";
 import { setupVite, serveStatic, log } from "./vite";
+import { verifyEmailConfig } from "./email";
 
 const app = express();
 
@@ -75,7 +76,16 @@ app.use((req, res, next) => {
     port,
     host: "0.0.0.0",
     reusePort: true,
-  }, () => {
+  }, async () => {
     log(`serving on port ${port}`);
+    
+    // Verify email configuration
+    const emailConfigured = await verifyEmailConfig();
+    if (emailConfigured) {
+      log('✓ Email configuration verified successfully');
+    } else {
+      log('✗ Email configuration failed - contact form will not work');
+      log('  Please check SMTP_HOST, SMTP_PORT, SMTP_USER, and SMTP_PASS environment variables');
+    }
   });
 })();

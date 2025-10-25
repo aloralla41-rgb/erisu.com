@@ -10,13 +10,22 @@ export interface ContactFormData {
 }
 
 export async function sendContactEmail(formData: ContactFormData): Promise<void> {
+  // Check if SMTP is configured
+  if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
+    throw new Error('SMTP configuration is incomplete. Please configure SMTP_HOST, SMTP_USER, and SMTP_PASS environment variables.');
+  }
+
   const transporter = nodemailer.createTransport({
     host: process.env.SMTP_HOST,
     port: parseInt(process.env.SMTP_PORT || '587'),
-    secure: process.env.SMTP_SECURE === 'true',
+    secure: process.env.SMTP_PORT === '465', // Use secure for port 465
     auth: {
       user: process.env.SMTP_USER,
       pass: process.env.SMTP_PASS,
+    },
+    tls: {
+      // Allow self-signed certificates
+      rejectUnauthorized: false,
     },
   });
 
@@ -109,13 +118,23 @@ Submitted on ${new Date().toLocaleString('en-EE', { timeZone: 'Europe/Tallinn' }
 
 export async function verifyEmailConfig(): Promise<boolean> {
   try {
+    if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
+      console.error('Email configuration error: Missing required environment variables');
+      console.error('  Required: SMTP_HOST, SMTP_USER, SMTP_PASS');
+      console.error('  Optional: SMTP_PORT (default: 587)');
+      return false;
+    }
+
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,
       port: parseInt(process.env.SMTP_PORT || '587'),
-      secure: process.env.SMTP_SECURE === 'true',
+      secure: process.env.SMTP_PORT === '465',
       auth: {
         user: process.env.SMTP_USER,
         pass: process.env.SMTP_PASS,
+      },
+      tls: {
+        rejectUnauthorized: false,
       },
     });
     
@@ -123,6 +142,10 @@ export async function verifyEmailConfig(): Promise<boolean> {
     return true;
   } catch (error) {
     console.error('Email configuration error:', error);
+    console.error('  SMTP Host:', process.env.SMTP_HOST);
+    console.error('  SMTP Port:', process.env.SMTP_PORT || '587');
+    console.error('  SMTP User:', process.env.SMTP_USER ? '(configured)' : '(missing)');
+    console.error('  SMTP Pass:', process.env.SMTP_PASS ? '(configured)' : '(missing)');
     return false;
   }
 }
