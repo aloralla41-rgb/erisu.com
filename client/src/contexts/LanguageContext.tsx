@@ -71,7 +71,7 @@ const translations = {
       },
       digital: {
         title: "Digital Solutions",
-        description: "Cutting-edge technology to drive your business forward",
+        description: "We help you implement digital tools and solutions with hands-on guidance and support at affordable rates",
       },
       website: {
         title: "Website Building",
@@ -207,7 +207,7 @@ const translations = {
       },
       digital: {
         title: "Digiteenused",
-        description: "Kaasaegsed tehnoloogiad ettevõtte arendamiseks",
+        description: "Aitame juurutada digitaalseid tööriistu ja lahendusi praktilise juhendamise ja toega taskukohase hinnaga",
       },
       website: {
         title: "Veebilehe Loomine",
