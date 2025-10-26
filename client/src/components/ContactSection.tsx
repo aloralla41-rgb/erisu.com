@@ -123,6 +123,7 @@ export default function ContactSection() {
     t("contact.services.consulting"),
     t("contact.services.digital"),
     t("contact.services.website"),
+    t("contact.services.modernization"),
     t("contact.services.other"),
   ];
 

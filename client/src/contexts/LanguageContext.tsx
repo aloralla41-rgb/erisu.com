@@ -77,6 +77,10 @@ const translations = {
         title: "Website Building",
         description: "Custom websites designed and built for your business",
       },
+      modernization: {
+        title: "Website Modernization",
+        description: "Transform your outdated website into a modern, fast, and user-friendly experience that drives results",
+      },
     },
     catalog: {
       title: "Our Catalog",
@@ -129,6 +133,7 @@ const translations = {
         consulting: "Business Consulting",
         digital: "Digital Solutions",
         website: "Website Building",
+        modernization: "Website Modernization",
         other: "Other Services",
       },
       info: {
@@ -208,6 +213,10 @@ const translations = {
         title: "Veebilehe Loomine",
         description: "Kohandatud veebilehed sinu äri jaoks",
       },
+      modernization: {
+        title: "Veebilehe Uuendamine",
+        description: "Muudame vana veebilehe kaasaegseks, kiireks ja kasutajasõbralikuks",
+      },
     },
     catalog: {
       title: "Meie Kataloog",
@@ -260,6 +269,7 @@ const translations = {
         consulting: "Konsultatsioon",
         digital: "Digiteenused",
         website: "Veebilehe Loomine",
+        modernization: "Veebilehe Uuendamine",
         other: "Muud Teenused",
       },
       info: {

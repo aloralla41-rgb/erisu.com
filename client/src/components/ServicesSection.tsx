@@ -1,5 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Zap, Users, Globe } from "lucide-react";
+import { Zap, Users, Globe, RefreshCw } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function ServicesSection() {
@@ -21,6 +21,11 @@ export default function ServicesSection() {
       title: t("services.website.title"),
       description: t("services.website.description"),
     },
+    {
+      icon: RefreshCw,
+      title: t("services.modernization.title"),
+      description: t("services.modernization.description"),
+    },
   ];
   
   return (
@@ -34,7 +39,7 @@ export default function ServicesSection() {
             {t("services.subtitle")}
           </p>
         </div>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, index) => (
             <Card
               key={index}
