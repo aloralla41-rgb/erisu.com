@@ -71,7 +71,7 @@ const translations = {
       },
       digital: {
         title: "Digital Solutions",
-        description: "We help you implement digital tools and solutions with hands-on guidance and support at affordable rates",
+        description: "When we do the job, your clients get a good emotion by just opening your website - beautiful, functional, and memorable",
       },
       website: {
         title: "Website Building",
@@ -207,7 +207,7 @@ const translations = {
       },
       digital: {
         title: "Digiteenused",
-        description: "Aitame juurutada digitaalseid tööriistu ja lahendusi praktilise juhendamise ja toega taskukohase hinnaga",
+        description: "Kui me töö ära teeme, siis sinu kliendid saavad head emotsiooni juba veebilehe avamisel - ilus, funktsionaalne ja meeldejääv",
       },
       website: {
         title: "Veebilehe Loomine",
