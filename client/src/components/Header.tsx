@@ -26,7 +26,7 @@ export default function Header() {
             <img 
               src="/erisu-logo.png" 
               alt="Erisu" 
-              className="h-10 w-auto transition-transform hover:scale-105"
+              className="h-12 md:h-14 lg:h-16 w-auto transition-transform hover:scale-105"
             />
           </Link>
 
