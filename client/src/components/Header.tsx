@@ -21,12 +21,12 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur-lg">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-auto py-4 items-center justify-between">
           <Link href="/" className="flex items-center gap-2 hover-elevate active-elevate-2 rounded-md px-3 py-2" data-testid="link-home">
             <img 
               src="/erisu-logo.png" 
               alt="Erisu" 
-              className="h-12 md:h-14 lg:h-16 w-auto transition-transform hover:scale-105"
+              className="h-96 md:h-[480px] lg:h-[560px] w-auto transition-transform hover:scale-105"
             />
           </Link>
 
