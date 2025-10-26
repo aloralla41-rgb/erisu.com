@@ -67,7 +67,7 @@ const translations = {
       subtitle: "Comprehensive solutions tailored to your needs",
       consulting: {
         title: "Consulting",
-        description: "Strategic guidance to optimize your business processes",
+        description: "We can teach you how to set it up by guiding you through everything, we can arrange and help you out by good affordable prices",
       },
       digital: {
         title: "Digital Solutions",
@@ -203,7 +203,7 @@ const translations = {
       subtitle: "Parimad lahendused sinu vajadustele",
       consulting: {
         title: "Konsultatsioon",
-        description: "Strateegiline nõustamine äriprotsesside optimeerimiseks",
+        description: "Õpetame ja juhendame sind läbi kogu seadistamise protsessi, pakkudes abi taskukohase hinnaga",
       },
       digital: {
         title: "Digiteenused",
