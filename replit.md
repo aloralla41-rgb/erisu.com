@@ -58,6 +58,21 @@ npm run db:push
 - `SMTP_PASS`: SMTP password or app password
 
 ## Recent Changes
+- **2025-10-27**: Portfolio section implementation
+  - Created Portfolio navigation section in header and footer
+  - Portfolio main page with 2 active categories (temporarily removed E-Commerce and Business)
+  - Portfolio categories: Portfolio Websites and Booking Sites
+  - Replaced "Blog & News Sites" with "Booking Sites" category
+  - Added erisu.eu as first portfolio example in Portfolio Websites section
+  - Portfolio example card displays:
+    - Website name and clickable external link
+    - Description (fully bilingual)
+    - Key features list (bilingual, responsive, contact form, service catalog)
+    - Technologies used (React, TypeScript, Tailwind CSS, Express.js, PostgreSQL)
+  - All portfolio content fully bilingual with natural translations
+  - Routes: /portfolio, /portfolio/personal, /portfolio/booking
+  - E-Commerce and Business categories hidden until examples are available
+
 - **2025-10-24**: Bilingual language support (Estonian/English)
   - Implemented LanguageContext with React Context API for global language state
   - Created comprehensive translation files with natural Estonian translations
@@ -99,7 +114,8 @@ npm run db:push
 - Modern, professional business services website
 - Responsive design with mobile-first approach
 - Hero section with call-to-action
-- Services showcase section (Consulting, Digital Solutions, and Website Building)
+- Services showcase section (Consulting, Digital Solutions, Website Building, and Website Modernization)
+- Portfolio section showcasing completed projects (currently featuring erisu.eu)
 - Catalog of offerings with pricing tiers
 - About page with company information
 - Contact form for inquiries (sends to info@erisu.eu)

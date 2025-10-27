@@ -215,6 +215,15 @@ const translations = {
         },
       },
       empty: "Portfolio examples coming soon! This is where we'll showcase our completed projects.",
+      examples: {
+        erisu: {
+          name: "Erisu",
+          url: "erisu.eu",
+          description: "Our own business services website - a modern, bilingual platform showcasing consulting and digital solutions.",
+          features: "Bilingual (Estonian/English), Contact form with email integration, Responsive design, Service catalog",
+          tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
+        },
+      },
     },
     footer: {
       description:
@@ -396,6 +405,15 @@ const translations = {
         },
       },
       empty: "Portfoolio näited tulevad varsti! Siia lisame lõpetatud projektid.",
+      examples: {
+        erisu: {
+          name: "Erisu",
+          url: "erisu.eu",
+          description: "Meie enda äriteenuste veebileht - kaasaegne, kahekeelne platvorm, mis tutvustab konsultatsiooni ja digiteenuseid.",
+          features: "Kahekeelne (Eesti/Inglise), Kontaktvorm e-posti integratsiooniga, Kohanelik disain, Teenuste kataloog",
+          tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
+        },
+      },
     },
     footer: {
       description:
