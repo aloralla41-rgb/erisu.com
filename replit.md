@@ -75,7 +75,7 @@ npm run db:push
   - E-Commerce and Business categories hidden until examples are available
   - Portfolio Examples:
     - erisu.eu (Portfolio Websites) - Business services platform
-    - templatereuser.app (Booking Sites) - Template management and booking application
+    - templatereuser.app (Booking Sites) - Comprehensive service business booking template with multi-step booking system, portfolio showcase, customer/admin dashboards, and complete design system
 
 - **2025-10-24**: Bilingual language support (Estonian/English)
   - Implemented LanguageContext with React Context API for global language state
