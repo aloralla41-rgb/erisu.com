@@ -54,6 +54,7 @@ const translations = {
     nav: {
       service: "Service",
       about: "About",
+      portfolio: "Portfolio",
       catalog: "Catalog",
       contact: "Get In Touch",
     },
@@ -192,6 +193,29 @@ const translations = {
       ctaText:
         "We're eager to take on new projects and prove what we can do. Let's start a conversation about how we can help your business succeed.",
     },
+    portfolio: {
+      title: "Our Portfolio",
+      subtitle: "Examples of websites we create",
+      types: {
+        ecommerce: {
+          title: "E-Commerce Websites",
+          description: "Online stores and shopping platforms",
+        },
+        business: {
+          title: "Business Websites",
+          description: "Corporate and professional websites",
+        },
+        portfolio: {
+          title: "Portfolio Websites",
+          description: "Personal and creative portfolios",
+        },
+        blog: {
+          title: "Blog & News Sites",
+          description: "Content-focused websites and blogs",
+        },
+      },
+      empty: "Portfolio examples coming soon! This is where we'll showcase our completed projects.",
+    },
     footer: {
       description:
         "Transforming businesses through expert consulting and digital solutions.",
@@ -200,6 +224,7 @@ const translations = {
       links: {
         aboutUs: "About Us",
         services: "Our Services",
+        portfolio: "Portfolio",
         catalog: "Catalog",
         contact: "Contact",
         privacy: "Privacy Policy",
@@ -212,6 +237,7 @@ const translations = {
     nav: {
       service: "Teenus",
       about: "Meist",
+      portfolio: "Portfoolio",
       catalog: "Kataloog",
       contact: "Võta Ühendust",
     },
@@ -348,6 +374,29 @@ const translations = {
       ctaText:
         "Oleme innukad võtma vastu uusi projekte ja tõestama, mida suudame. Alustame vestlust selle üle, kuidas saame aidata sinu äril edukaks saada.",
     },
+    portfolio: {
+      title: "Meie Portfoolio",
+      subtitle: "Näited veebilehtedest, mida loome",
+      types: {
+        ecommerce: {
+          title: "E-poe Lehed",
+          description: "Veebikauplused ja müügiplatvormid",
+        },
+        business: {
+          title: "Äri Veebilehed",
+          description: "Ettevõtte ja professionaalsed veebilehed",
+        },
+        portfolio: {
+          title: "Portfoolio Lehed",
+          description: "Isiklikud ja loomingulised portfooliod",
+        },
+        blog: {
+          title: "Blogi ja Uudiste Lehed",
+          description: "Sisule keskendunud veebilehed ja blogid",
+        },
+      },
+      empty: "Portfoolio näited tulevad varsti! Siia lisame lõpetatud projektid.",
+    },
     footer: {
       description:
         "Muudame ettevõtteid professionaalse nõustamise ja digilahenduste kaudu.",
@@ -356,6 +405,7 @@ const translations = {
       links: {
         aboutUs: "Meist",
         services: "Meie Teenused",
+        portfolio: "Portfoolio",
         catalog: "Kataloog",
         contact: "Kontakt",
         privacy: "Privaatsuspoliitika",

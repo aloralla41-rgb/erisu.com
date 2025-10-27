@@ -13,6 +13,11 @@ import Catalog from "@/pages/Catalog";
 import Contact from "@/pages/Contact";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import TermsOfService from "@/pages/TermsOfService";
+import PortfolioPage from "@/pages/portfolio/PortfolioPage";
+import EcommercePage from "@/pages/portfolio/EcommercePage";
+import BusinessPage from "@/pages/portfolio/BusinessPage";
+import PersonalPage from "@/pages/portfolio/PersonalPage";
+import BlogPage from "@/pages/portfolio/BlogPage";
 import NotFound from "@/pages/not-found";
 
 const pageVariants = {
@@ -64,6 +69,31 @@ function Router() {
         <Route path="/about">
           <PageWrapper>
             <About />
+          </PageWrapper>
+        </Route>
+        <Route path="/portfolio">
+          <PageWrapper>
+            <PortfolioPage />
+          </PageWrapper>
+        </Route>
+        <Route path="/portfolio/ecommerce">
+          <PageWrapper>
+            <EcommercePage />
+          </PageWrapper>
+        </Route>
+        <Route path="/portfolio/business">
+          <PageWrapper>
+            <BusinessPage />
+          </PageWrapper>
+        </Route>
+        <Route path="/portfolio/personal">
+          <PageWrapper>
+            <PersonalPage />
+          </PageWrapper>
+        </Route>
+        <Route path="/portfolio/blog">
+          <PageWrapper>
+            <BlogPage />
           </PageWrapper>
         </Route>
         <Route path="/catalog">
