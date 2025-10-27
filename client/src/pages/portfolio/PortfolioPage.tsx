@@ -1,24 +1,12 @@
 import { Link } from "wouter";
 import { Card, CardContent } from "@/components/ui/card";
-import { ShoppingCart, Briefcase, User, Calendar } from "lucide-react";
+import { User, Calendar } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function PortfolioPage() {
   const { t } = useLanguage();
 
   const portfolioTypes = [
-    {
-      icon: ShoppingCart,
-      title: t("portfolio.types.ecommerce.title"),
-      description: t("portfolio.types.ecommerce.description"),
-      path: "/portfolio/ecommerce",
-    },
-    {
-      icon: Briefcase,
-      title: t("portfolio.types.business.title"),
-      description: t("portfolio.types.business.description"),
-      path: "/portfolio/business",
-    },
     {
       icon: User,
       title: t("portfolio.types.portfolio.title"),
@@ -46,7 +34,7 @@ export default function PortfolioPage() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
             {portfolioTypes.map((type, index) => (
               <Link key={index} href={type.path}>
                 <Card className="hover-elevate transition-all duration-300 hover:scale-105 cursor-pointer h-full">
