@@ -209,9 +209,9 @@ const translations = {
           title: "Portfolio Websites",
           description: "Personal and creative portfolios",
         },
-        blog: {
-          title: "Blog & News Sites",
-          description: "Content-focused websites and blogs",
+        booking: {
+          title: "Booking Sites",
+          description: "Reservation and appointment booking platforms",
         },
       },
       empty: "Portfolio examples coming soon! This is where we'll showcase our completed projects.",
@@ -390,9 +390,9 @@ const translations = {
           title: "Portfoolio Lehed",
           description: "Isiklikud ja loomingulised portfooliod",
         },
-        blog: {
-          title: "Blogi ja Uudiste Lehed",
-          description: "Sisule keskendunud veebilehed ja blogid",
+        booking: {
+          title: "Broneerimise Lehed",
+          description: "Reserveerimise ja aja broneerimise platvormid",
         },
       },
       empty: "Portfoolio näited tulevad varsti! Siia lisame lõpetatud projektid.",

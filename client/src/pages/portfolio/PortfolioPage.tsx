@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Card, CardContent } from "@/components/ui/card";
-import { ShoppingCart, Briefcase, User, FileText } from "lucide-react";
+import { ShoppingCart, Briefcase, User, Calendar } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function PortfolioPage() {
@@ -26,10 +26,10 @@ export default function PortfolioPage() {
       path: "/portfolio/personal",
     },
     {
-      icon: FileText,
-      title: t("portfolio.types.blog.title"),
-      description: t("portfolio.types.blog.description"),
-      path: "/portfolio/blog",
+      icon: Calendar,
+      title: t("portfolio.types.booking.title"),
+      description: t("portfolio.types.booking.description"),
+      path: "/portfolio/booking",
     },
   ];
 

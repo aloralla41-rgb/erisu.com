@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-export default function BlogPage() {
+export default function BookingPage() {
   const { t } = useLanguage();
 
   return (
@@ -19,10 +19,10 @@ export default function BlogPage() {
 
           <div className="text-center space-y-4 mb-16">
             <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
-              {t("portfolio.types.blog.title")}
+              {t("portfolio.types.booking.title")}
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              {t("portfolio.types.blog.description")}
+              {t("portfolio.types.booking.description")}
             </p>
           </div>
 

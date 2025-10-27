@@ -17,7 +17,7 @@ import PortfolioPage from "@/pages/portfolio/PortfolioPage";
 import EcommercePage from "@/pages/portfolio/EcommercePage";
 import BusinessPage from "@/pages/portfolio/BusinessPage";
 import PersonalPage from "@/pages/portfolio/PersonalPage";
-import BlogPage from "@/pages/portfolio/BlogPage";
+import BookingPage from "@/pages/portfolio/BookingPage";
 import NotFound from "@/pages/not-found";
 
 const pageVariants = {
@@ -91,9 +91,9 @@ function Router() {
             <PersonalPage />
           </PageWrapper>
         </Route>
-        <Route path="/portfolio/blog">
+        <Route path="/portfolio/booking">
           <PageWrapper>
-            <BlogPage />
+            <BookingPage />
           </PageWrapper>
         </Route>
         <Route path="/catalog">
