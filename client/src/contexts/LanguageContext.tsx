@@ -223,6 +223,13 @@ const translations = {
           features: "Bilingual (Estonian/English), Contact form with email integration, Responsive design, Service catalog",
           tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
         },
+        templatereuser: {
+          name: "TemplateReuser",
+          url: "templatereuser.app",
+          description: "A template management and booking application that helps users organize and reuse templates efficiently.",
+          features: "Template library, Booking system, User-friendly interface, Template customization",
+          tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
+        },
       },
     },
     footer: {
@@ -411,6 +418,13 @@ const translations = {
           url: "erisu.eu",
           description: "Meie enda äriteenuste veebileht - kaasaegne, kahekeelne platvorm, mis tutvustab konsultatsiooni ja digiteenuseid.",
           features: "Kahekeelne (Eesti/Inglise), Kontaktvorm e-posti integratsiooniga, Kohanelik disain, Teenuste kataloog",
+          tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
+        },
+        templatereuser: {
+          name: "TemplateReuser",
+          url: "templatereuser.app",
+          description: "Mallide haldamise ja broneerimise rakendus, mis aitab kasutajatel malle tõhusalt korraldada ja taaskasutada.",
+          features: "Mallide kogu, Broneerimissüsteem, Kasutajasõbralik liides, Mallide kohandamine",
           tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
         },
       },

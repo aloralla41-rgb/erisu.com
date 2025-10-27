@@ -64,14 +64,18 @@ npm run db:push
   - Portfolio categories: Portfolio Websites and Booking Sites
   - Replaced "Blog & News Sites" with "Booking Sites" category
   - Added erisu.eu as first portfolio example in Portfolio Websites section
-  - Portfolio example card displays:
+  - Added TemplateReuser app to Booking Sites portfolio section
+  - Portfolio example cards display:
     - Website name and clickable external link
     - Description (fully bilingual)
-    - Key features list (bilingual, responsive, contact form, service catalog)
+    - Key features list (dynamically parsed from comma-separated string)
     - Technologies used (React, TypeScript, Tailwind CSS, Express.js, PostgreSQL)
   - All portfolio content fully bilingual with natural translations
   - Routes: /portfolio, /portfolio/personal, /portfolio/booking
   - E-Commerce and Business categories hidden until examples are available
+  - Portfolio Examples:
+    - erisu.eu (Portfolio Websites) - Business services platform
+    - templatereuser.app (Booking Sites) - Template management and booking application
 
 - **2025-10-24**: Bilingual language support (Estonian/English)
   - Implemented LanguageContext with React Context API for global language state
