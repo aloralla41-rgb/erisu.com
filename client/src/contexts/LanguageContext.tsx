@@ -225,7 +225,8 @@ const translations = {
         },
         templatereuser: {
           name: "Service Business Booking Template",
-          url: "templatereuser.app",
+          url: "https://example-website-booking.replit.app",
+          linkText: "Booking site sample",
           description: "A comprehensive, production-ready booking template designed for service businesses. Features complete customer booking flows, portfolio showcases, admin dashboards, and a professional design system.",
           features: "Multi-step booking system, Service portfolio showcase, Customer dashboard, Admin management panel, Calendar & time slot selection, Real-time availability, Responsive design system, Complete UI component library",
           tech: "React, TypeScript, Tailwind CSS, Poppins/Inter Fonts, Modular Architecture",
@@ -422,7 +423,8 @@ const translations = {
         },
         templatereuser: {
           name: "Teenuste Broneerimise Mall",
-          url: "templatereuser.app",
+          url: "https://example-website-booking.replit.app",
+          linkText: "Broneerimise veebilehe näidis",
           description: "Terviklik, tootmisvalmis broneerimismall, mis on loodud teenusettevõtetele. Sisaldab täielikke kliendi broneerimise voogusid, portfoolio esitlust, halduspaneele ja professionaalset disainisüsteemi.",
           features: "Mitme sammuga broneerimissüsteem, Teenuste portfoolio esitlus, Kliendi töölaud, Halduspaneel, Kalendri ja ajaslotide valik, Reaalajas saadavus, Reageeriv disainisüsteem, Täielik UI komponentide raamatukogu",
           tech: "React, TypeScript, Tailwind CSS, Poppins/Inter Fondid, Modulaarne Arhitektuur",

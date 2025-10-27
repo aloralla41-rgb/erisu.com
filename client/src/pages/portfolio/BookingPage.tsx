@@ -33,7 +33,7 @@ export default function BookingPage() {
                 <CardTitle className="flex items-center justify-between">
                   <span>{t("portfolio.examples.templatereuser.name")}</span>
                   <a
-                    href={`https://${t("portfolio.examples.templatereuser.url")}`}
+                    href={t("portfolio.examples.templatereuser.url")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-primary hover:text-primary/80 transition-colors"
@@ -48,12 +48,12 @@ export default function BookingPage() {
                     {t("portfolio.examples.templatereuser.description")}
                   </p>
                   <a
-                    href={`https://${t("portfolio.examples.templatereuser.url")}`}
+                    href={t("portfolio.examples.templatereuser.url")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-primary hover:underline inline-flex items-center gap-2"
                   >
-                    {t("portfolio.examples.templatereuser.url")}
+                    {t("portfolio.examples.templatereuser.linkText")}
                     <ExternalLink className="h-4 w-4" />
                   </a>
                 </div>
