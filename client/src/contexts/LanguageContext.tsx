@@ -214,21 +214,26 @@ const translations = {
           description: "Reservation and appointment booking platforms",
         },
       },
-      empty: "Portfolio examples coming soon! This is where we'll showcase our completed projects.",
+      empty:
+        "Portfolio examples coming soon! This is where we'll showcase our completed projects.",
       examples: {
         erisu: {
           name: "Erisu",
           url: "erisu.eu",
-          description: "Our own business services website - a modern, bilingual platform showcasing consulting and digital solutions.",
-          features: "Bilingual (Estonian/English), Contact form with email integration, Responsive design, Service catalog",
+          description:
+            "Our own business services website - a modern, bilingual platform showcasing consulting and digital solutions.",
+          features:
+            "Bilingual (Estonian/English), Contact form with email integration, Responsive design, Service catalog",
           tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
         },
         templatereuser: {
           name: "Service Business Booking Template",
           url: "https://example-website-booking.replit.app",
           linkText: "Booking site sample",
-          description: "A comprehensive, production-ready booking template designed for service businesses. Features complete customer booking flows, portfolio showcases, admin dashboards, and a professional design system.",
-          features: "Multi-step booking system, Service portfolio showcase, Customer dashboard, Admin management panel, Calendar & time slot selection, Real-time availability, Responsive design system, Complete UI component library",
+          description:
+            "A comprehensive, production-ready booking template designed for service businesses. Features complete customer booking flows, portfolio showcases, admin dashboards, and a professional design system.",
+          features:
+            "Multi-step booking system, Service portfolio showcase, Customer dashboard, Admin management panel, Calendar & time slot selection, Real-time availability, Responsive design system, Complete UI component library",
           tech: "React, TypeScript, Tailwind CSS, Poppins/Inter Fonts, Modular Architecture",
         },
       },
@@ -373,20 +378,19 @@ const translations = {
       paragraph3:
         "Usume autentsete suhete loomisesse klientidega juba esimesest päevast. Olles ise uus firma, mõistame väljakutseid, millega ettevõtted silmitsi seisavad, ning oleme innukad kasutama oma oskusi ja värskeid lähenemisviise, et aidata teid.",
       paragraph4:
-        "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremadadd firmad sageli pakkuda ei suuda.",
+        "Iga suur ettevõte alustas kuskilt ja see on meie algus. Otsime kliente, kes on valmis koos meiega kasvama, ning vastutasuks lubame anda parima, konkurentsivõimelisi hindu ja personaalset tähelepanu, mida suuremad firmad sageli pakkuda ei suuda.",
       whyChooseTitle: "Miks Valida Meid?",
       value1Title: "Värske Perspektiiv",
       value1Desc:
         "Toome innovaatilisi ideid ja kaasaegseid lähenemisviise äriprobleemide lahendamiseks.",
       value2Title: "Pühendunud Tugi",
       value2Desc:
-        "Uue ettevõttena on meile oluline iga klient ja saab meie täieliku tähelepanu.",
+        "Väiksema ettevõttena saame pakkuda seda, mida suured agentuurid ei saa - personaalset tähelepanu igale kliendile.",
       value3Title: "Konkurentsivõimeline Hind",
-      value3Desc:
-        "Pakume kvaliteetseid teenuseid taskukohaste hindadega, samal ajal kui ehitame oma portfelli.",
+      value3Desc: "Pakume kvaliteetseid veebilahendusi taskukohaste hindadega.",
       value4Title: "Kasvame Koos",
       value4Desc:
-        "Ehitame oma äri koos sinu omaga, olles pühendunud vastastikusele edule.",
+        "Sinu edu on meie edu - oleme pühendunud sinu projekti õnnestumisele.",
       ctaTitle: "Valmis Olema Meie Esimene Edukas Lugu?",
       ctaText:
         "Oleme innukad võtma vastu uusi projekte ja tõestama, mida suudame. Alustame vestlust selle üle, kuidas saame aidata sinu äril edukaks saada.",
@@ -412,21 +416,26 @@ const translations = {
           description: "Reserveerimise ja aja broneerimise platvormid",
         },
       },
-      empty: "Portfoolio näited tulevad varsti! Siia lisame lõpetatud projektid.",
+      empty:
+        "Portfoolio näited tulevad varsti! Siia lisame lõpetatud projektid.",
       examples: {
         erisu: {
           name: "Erisu",
           url: "erisu.eu",
-          description: "Meie enda äriteenuste veebileht - kaasaegne, kahekeelne platvorm, mis tutvustab konsultatsiooni ja digiteenuseid.",
-          features: "Kahekeelne (Eesti/Inglise), Kontaktvorm e-posti integratsiooniga, Kohanelik disain, Teenuste kataloog",
+          description:
+            "Meie enda äriteenuste veebileht - kaasaegne, kahekeelne platvorm, mis tutvustab konsultatsiooni ja digiteenuseid.",
+          features:
+            "Kahekeelne (Eesti/Inglise), Kontaktvorm e-posti integratsiooniga, Kohanelik disain, Teenuste kataloog",
           tech: "React, TypeScript, Tailwind CSS, Express.js, PostgreSQL",
         },
         templatereuser: {
           name: "Teenuste Broneerimise Mall",
           url: "https://example-website-booking.replit.app",
           linkText: "Broneerimise veebilehe näidis",
-          description: "Terviklik, tootmisvalmis broneerimismall, mis on loodud teenusettevõtetele. Sisaldab täielikke kliendi broneerimise voogusid, portfoolio esitlust, halduspaneele ja professionaalset disainisüsteemi.",
-          features: "Mitme sammuga broneerimissüsteem, Teenuste portfoolio esitlus, Kliendi töölaud, Halduspaneel, Kalendri ja ajaslotide valik, Reaalajas saadavus, Reageeriv disainisüsteem, Täielik UI komponentide raamatukogu",
+          description:
+            "Terviklik, tootmisvalmis broneerimismall, mis on loodud teenusettevõtetele. Sisaldab täielikke kliendi broneerimise voogusid, portfoolio esitlust, halduspaneele ja professionaalset disainisüsteemi.",
+          features:
+            "Mitme sammuga broneerimissüsteem, Teenuste portfoolio esitlus, Kliendi töölaud, Halduspaneel, Kalendri ja ajaslotide valik, Reaalajas saadavus, Reageeriv disainisüsteem, Täielik UI komponentide raamatukogu",
           tech: "React, TypeScript, Tailwind CSS, Poppins/Inter Fondid, Modulaarne Arhitektuur",
         },
       },
