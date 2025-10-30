@@ -68,7 +68,7 @@ const translations = {
     },
     services: {
       title: "Our Services",
-      subtitle: "Comprehensive solutions tailored to your needs",
+      subtitle: "Best solutions for your business",
       consulting: {
         title: "Consulting",
         description:
@@ -94,7 +94,7 @@ const translations = {
       comingSoon: "Coming Soon",
       subtitle: "We're preparing something special for you",
       description:
-        "Our service catalog is currently being developed. Check back soon to discover all the amazing solutions we have in store for your business.",
+        "Our service catalog is launching soon. We're building innovative solutions designed specifically for businesses like yours",
     },
     contact: {
       title: "Get In Touch",
@@ -299,7 +299,7 @@ const translations = {
       comingSoon: "Varsti tulekul",
       subtitle: "Valmistame ette midagi erilist",
       description:
-        "Meie teenuste kataloog on hetkel väljatöötamisel. Külasta meid varsti, et avastada kõik suurepärased lahendused, mida pakume sinu äri jaoks.",
+        "Meie teenuste kataloog käivitatakse varsti. Loome uuenduslikke lahendusi, mis on loodud just sinu äri jaoks",
     },
     contact: {
       title: "Võta Ühendust",
