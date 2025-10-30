@@ -273,7 +273,7 @@ const translations = {
     },
     services: {
       title: "Meie Teenused",
-      subtitle: "Parimad lahendused sinu vajadustele",
+      subtitle: "Parimad lahendused sinu ettevõttele",
       consulting: {
         title: "Konsultatsioon",
         description:
