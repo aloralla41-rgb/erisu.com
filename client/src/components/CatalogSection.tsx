@@ -6,7 +6,7 @@ export default function CatalogSection() {
   const catalogItems = [
     {
       id: 1,
-      title: "Sweetmary Cupcake",
+      title: "Cupcake shop",
       description:
         language === "et"
           ? "Veebileht kuppkookide müümiseks"
@@ -17,10 +17,10 @@ export default function CatalogSection() {
     },
     {
       id: 2,
-      title: "ToruExpert",
+      title: "Plumbing service",
       description:
         language === "et"
-          ? "Veebileht torumeistrite teenustele"
+          ? "Veebileht toru teenustele"
           : "Website for plumbing services",
       image: "/images/toruexpert.png",
       category: language === "et" ? "Teenused" : "Services",
@@ -28,7 +28,7 @@ export default function CatalogSection() {
     },
     {
       id: 3,
-      title: "Example Restaurant",
+      title: "Restaurant",
       description:
         language === "et"
           ? "Veebileht restoranile broneerimisvõimalusega"
