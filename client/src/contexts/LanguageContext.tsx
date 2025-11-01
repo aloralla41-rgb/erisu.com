@@ -60,7 +60,7 @@ const translations = {
     },
     hero: {
       title1: "Transform your website with",
-      title2: "Expert Solutions",
+      title2: "Expert Solution",
       subtitle:
         "Erisu is made especially for you whenever and wherever. We are here to help you to get the best solution for your business.",
       getStarted: "Get Started",
@@ -265,7 +265,7 @@ const translations = {
     },
     hero: {
       title1: "Muuda oma veebileht",
-      title2: "Professionaalseks",
+      title2: "Professionaalsele Tasemele",
       subtitle:
         "Erisu on loodud just sinu jaoks, kus iganes ja millal iganes. Aitame sul leida parima lahenduse sinu äri jaoks.",
       getStarted: "Alusta Kohe",
