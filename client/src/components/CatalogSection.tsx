@@ -48,6 +48,28 @@ export default function CatalogSection() {
       category: language === "et" ? "Teenused" : "Services",
       tags: ["React", "Booking", "Gallery"],
     },
+    {
+      id: 5,
+      title: language === "et" ? "Jõusaal" : "Gym",
+      description:
+        language === "et"
+          ? "Näidis jõusaali veebilehest liikmeks astumisega"
+          : "Example gym site with membership plans",
+      image: "/images/gym.png",
+      category: language === "et" ? "Fitness" : "Fitness",
+      tags: ["React", "Membership", "Classes"],
+    },
+    {
+      id: 6,
+      title: language === "et" ? "Kinnisvaramaakler" : "Real Estate",
+      description:
+        language === "et"
+          ? "Näidis kinnisvaramaakler veebilehest kinnistute otsimisega"
+          : "Example real estate site with property search",
+      image: "/images/realestate.png",
+      category: language === "et" ? "Kinnisvara" : "Real Estate",
+      tags: ["Next.js", "Search", "Listings"],
+    },
   ];
 
   return (
@@ -67,7 +89,7 @@ export default function CatalogSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
           {catalogItems.map((item) => (
             <div
               key={item.id}
