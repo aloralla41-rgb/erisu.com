@@ -59,10 +59,10 @@ const translations = {
       contact: "Get In Touch",
     },
     hero: {
-      title1: "Transform your website with",
-      title2: "Expert Solution",
+      title1: "Turn Visitors Into Customers with",
+      title2: "Stunning Website",
       subtitle:
-        "Erisu is made especially for you whenever and wherever. We are here to help you to get the best solution for your business.",
+        "We build high-converting websites for startups and transform outdated sites into modern money-makers. Ready to grow your business?",
       getStarted: "Get Started",
       learnMore: "Learn More",
     },
@@ -264,10 +264,10 @@ const translations = {
       contact: "Võta Ühendust",
     },
     hero: {
-      title1: "Muuda oma veebileht",
-      title2: "Professionaalsele Tasemele",
+      title1: "Muuda külastajad klientideks",
+      title2: "Suurepärase veebilehega",
       subtitle:
-        "Erisu on loodud just sinu jaoks, kus iganes ja millal iganes. Aitame sul leida parima lahenduse sinu äri jaoks.",
+        "Loome veebilehed, mis toovad sulle kliente, ja teeme vanast lehest uue, mis müüb. Alustame?",
       getStarted: "Alusta Kohe",
       learnMore: "Loe Lähemalt",
     },

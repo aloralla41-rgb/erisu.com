@@ -6,44 +6,44 @@ export default function CatalogSection() {
   const catalogItems = [
     {
       id: 1,
-      title: "Cupcake shop",
+      title: language === "et" ? "Kuppkoogipood" : "Cupcake Shop",
       description:
         language === "et"
-          ? "Veebileht kuppkookide müümiseks"
-          : "Website for selling cupcakes",
+          ? "Näidis e-poe veebilehest koos ostukorviga"
+          : "Example online shop with shopping cart",
       image: "/images/sweetmary-cupcake.png",
       category: language === "et" ? "E-pood" : "Online Shop",
       tags: ["React", "E-Commerce", "Stripe"],
     },
     {
       id: 2,
-      title: "Plumbing service",
+      title: language === "et" ? "Toruteenus" : "Plumbing Service",
       description:
         language === "et"
-          ? "Veebileht toru teenustele"
-          : "Website for plumbing services",
+          ? "Näidis teenuse veebilehest broneerimisvõimalusega"
+          : "Example service website with booking",
       image: "/images/toruexpert.png",
       category: language === "et" ? "Teenused" : "Services",
       tags: ["Next.js", "SEO", "Booking"],
     },
     {
       id: 3,
-      title: "Restaurant",
+      title: language === "et" ? "Restoran" : "Restaurant",
       description:
         language === "et"
-          ? "Veebileht restoranile broneerimisvõimalusega"
-          : "Restaurant website with reservations",
+          ? "Näidis restorani veebilehest menüü ja broneerimisvõimalusega"
+          : "Example restaurant site with menu and reservations",
       image: "/images/restaurant.png",
       category: language === "et" ? "Restoran" : "Restaurant",
       tags: ["Next.js", "Reservations", "Menu"],
     },
     {
       id: 4,
-      title: "Barbershop",
+      title: language === "et" ? "Juuksur" : "Barbershop",
       description:
         language === "et"
-          ? "Veebileht juuksurile broneerimissüsteemiga"
-          : "Barber website with booking system",
+          ? "Näidis juuksuri veebilehest broneerimissüsteemiga"
+          : "Example barber site with booking system",
       image: "/images/barbershop.png",
       category: language === "et" ? "Teenused" : "Services",
       tags: ["React", "Booking", "Gallery"],
@@ -55,15 +55,15 @@ export default function CatalogSection() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center space-y-6 mb-20">
           <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-bold uppercase tracking-wider">
-            {language === "et" ? "Meie tööd" : "Our Work"}
+            {language === "et" ? "Näited" : "Examples"}
           </span>
           <h2 className="text-5xl lg:text-6xl font-bold tracking-tight">
-            {language === "et" ? "Tehtud projektid" : "Our Projects"}
+            {language === "et" ? "Mida me saame teha?" : "What Can We Build?"}
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             {language === "et"
-              ? "Vaata, milliseid veebilehti oleme teinud"
-              : "Check out the websites we've built"}
+              ? "Vaata näiteid, milliseid veebilehti me sulle teeme"
+              : "Check out examples of websites we can create for you"}
           </p>
         </div>
 
@@ -73,12 +73,15 @@ export default function CatalogSection() {
               key={item.id}
               className="group relative rounded-3xl overflow-hidden border-2 border-border bg-card hover:border-primary/50 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500"
             >
-              <div className="aspect-video overflow-hidden bg-gradient-to-br from-muted to-muted/50">
+              <div className="aspect-video overflow-hidden bg-gradient-to-br from-muted to-muted/50 relative">
                 <img
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
+                <div className="absolute top-4 right-4 bg-background/90 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs font-semibold">
+                  {language === "et" ? "Näidis" : "Example"}
+                </div>
               </div>
 
               <div className="p-8 space-y-5">
