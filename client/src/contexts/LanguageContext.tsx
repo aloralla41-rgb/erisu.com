@@ -55,7 +55,6 @@ const translations = {
       service: "Services",
       about: "About",
       portfolio: "Portfolio",
-      catalog: "Catalog",
       contact: "Get Started",
     },
     hero: {
@@ -89,13 +88,6 @@ const translations = {
         description:
           "Is your website from 2010? We'll make it modern, fast, and mobile-friendly for €300-600.",
       },
-    },
-    catalog: {
-      title: "Our Packages",
-      comingSoon: "Coming This Week",
-      subtitle: "Simple pricing. No surprises.",
-      description:
-        "We're launching ready-to-go website packages. Pick your style, add your content, launch in days.",
     },
     contact: {
       title: "Let's Talk",
@@ -243,7 +235,6 @@ const translations = {
         aboutUs: "About",
         services: "Services",
         portfolio: "Portfolio",
-        catalog: "Packages",
         contact: "Contact",
         privacy: "Privacy",
         terms: "Terms",
@@ -256,7 +247,6 @@ const translations = {
       service: "Teenused",
       about: "Meist",
       portfolio: "Tööd",
-      catalog: "Paketid",
       contact: "Alusta",
     },
     hero: {
@@ -290,13 +280,6 @@ const translations = {
         description:
           "On su veebileht aastast 2010? Teeme selle kaasaegseks, kiireks ja mobiilsõbralikuks €300-600 eest.",
       },
-    },
-    catalog: {
-      title: "Meie Paketid",
-      comingSoon: "Tulemas Sel Nädalal",
-      subtitle: "Lihtne hinnakiri. Ei mingeid üllatusi.",
-      description:
-        "Käivitame valmis veebilehtede pakette. Vali stiil, lisa oma sisu, käivita päevade jooksul.",
     },
     contact: {
       title: "Räägime",
@@ -443,7 +426,6 @@ const translations = {
         aboutUs: "Meist",
         services: "Teenused",
         portfolio: "Tööd",
-        catalog: "Paketid",
         contact: "Kontakt",
         privacy: "Privaatsus",
         terms: "Tingimused",

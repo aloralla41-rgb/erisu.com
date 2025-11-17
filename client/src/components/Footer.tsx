@@ -9,7 +9,6 @@ export default function Footer() {
       { label: t("footer.links.aboutUs"), path: "/about" },
       { label: t("footer.links.services"), path: "/" },
       { label: t("footer.links.portfolio"), path: "/portfolio" },
-      { label: t("footer.links.catalog"), path: "/catalog" },
       { label: t("footer.links.contact"), path: "/contact" },
     ],
     legal: [
