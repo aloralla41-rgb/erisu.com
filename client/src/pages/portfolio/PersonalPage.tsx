@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowLeft, ExternalLink, CheckCircle2 } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function PersonalPage() {
@@ -12,7 +11,7 @@ export default function PersonalPage() {
       <section className="py-20 px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           <Link href="/portfolio">
-            <Button variant="ghost" className="mb-8">
+            <Button variant="ghost" className="mb-8" data-testid="button-back-portfolio">
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to Portfolio
             </Button>
@@ -27,62 +26,10 @@ export default function PersonalPage() {
             </p>
           </div>
 
-          <div className="max-w-4xl mx-auto space-y-8">
-            <Card className="hover-elevate transition-all duration-300">
-              <CardHeader>
-                <CardTitle className="flex items-center justify-between">
-                  <span>{t("portfolio.examples.erisu.name")}</span>
-                  <a
-                    href={`https://${t("portfolio.examples.erisu.url")}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary hover:text-primary/80 transition-colors"
-                  >
-                    <ExternalLink className="h-5 w-5" />
-                  </a>
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div>
-                  <p className="text-muted-foreground mb-4">
-                    {t("portfolio.examples.erisu.description")}
-                  </p>
-                  <a
-                    href={`https://${t("portfolio.examples.erisu.url")}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-primary hover:underline inline-flex items-center gap-2"
-                  >
-                    {t("portfolio.examples.erisu.url")}
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold mb-3 flex items-center gap-2">
-                    <CheckCircle2 className="h-5 w-5 text-primary" />
-                    Key Features
-                  </h3>
-                  <div className="grid gap-2">
-                    {t("portfolio.examples.erisu.features")
-                      .split(", ")
-                      .map((feature: string, index: number) => (
-                        <div key={index} className="flex items-start gap-2">
-                          <div className="h-1.5 w-1.5 rounded-full bg-primary mt-2" />
-                          <span className="text-muted-foreground">{feature}</span>
-                        </div>
-                      ))}
-                  </div>
-                </div>
-
-                <div>
-                  <h3 className="font-semibold mb-2">Technologies Used</h3>
-                  <p className="text-muted-foreground">
-                    {t("portfolio.examples.erisu.tech")}
-                  </p>
-                </div>
-              </CardContent>
-            </Card>
+          <div className="max-w-3xl mx-auto text-center py-20">
+            <p className="text-xl text-muted-foreground">
+              {t("portfolio.empty")}
+            </p>
           </div>
         </div>
       </section>
