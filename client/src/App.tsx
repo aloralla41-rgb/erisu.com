@@ -9,7 +9,6 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
-import Catalog from "@/pages/Catalog";
 import Contact from "@/pages/Contact";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import TermsOfService from "@/pages/TermsOfService";
@@ -94,11 +93,6 @@ function Router() {
         <Route path="/portfolio/booking">
           <PageWrapper>
             <BookingPage />
-          </PageWrapper>
-        </Route>
-        <Route path="/catalog">
-          <PageWrapper>
-            <Catalog />
           </PageWrapper>
         </Route>
         <Route path="/contact">

@@ -13,7 +13,6 @@ export default function Header() {
     { label: t("nav.service"), path: "/" },
     { label: t("nav.about"), path: "/about" },
     { label: t("nav.portfolio"), path: "/portfolio" },
-    { label: t("nav.catalog"), path: "/catalog" },
     { label: t("nav.contact"), path: "/contact" },
   ];
 
