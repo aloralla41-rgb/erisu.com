@@ -353,7 +353,7 @@ const translations = {
       paragraph1:
         "Erisu algas sest nägime liiga palju Eesti väikeettevõtteid maksmas €2,000+ lihtsate veebilehtede eest. See on hull.",
       paragraph2:
-        "Oleme 16-aastane ettevõtja Pärnust kes õppis professionaalseid veebilehti tegema. Ei fancy kontoreid. Ei kalleid kulusid. Lihtsalt hea töö ausate hindadega.",
+        "Olen ettevõtja Pärnust kes õppis professionaalseid veebilehti tegema. Ei fancy kontoreid. Ei kalleid kulusid. Lihtsalt hea töö ausate hindadega.",
       paragraph3:
         "Meie esimene klient maksis €800 täieliku kohviku veebilehe eest koos online tellimusega. Ta on õnnelik. Meie oleme õnnelikud. Nii peakski äri käima.",
       paragraph4:
